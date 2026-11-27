@@ -30,6 +30,13 @@ export default function Layout() {
             >
               {t('footerReport')}
             </a>
+            <span style={{ margin: '0 8px', color: 'var(--border-color)' }}>·</span>
+            <a
+              href="/privacy-policy"
+              style={{ color: 'var(--primary-strong-color)', fontWeight: 700, textDecoration: 'none' }}
+            >
+              {t('footerPrivacy')}
+            </a>
           </p>
         </div>
       </footer>

@@ -80,7 +80,8 @@
 ### Web 端（Cloudflare Pages，Vite + React + TS）
 - 源码 `web/src/`，构建在 `web/` 下 `npm run build`（tsc -b && vite build && node scripts/gen-static-pages.ts）。
 - **数据架构（codex 2026-07-17 改）**：原单一 `web/public/data/all.json` 已拆分为 `web/public/data/shortcuts/<id>.json`（153 个应用各一文件）+ `apps.json` + `search.json`。改 shortcut 数据后需重新 `npm run build` 才会重新生成静态页与 `all.json` 等价产物。
-- 静态 SEO 页由 `web/scripts/gen-static-pages.ts` 在 build 时生成（153 apps + 9 categories），输出到 `web/dist`。
+- 静态 SEO 页由 `web/scripts/gen-static-pages.ts` 在 build 时生成，输出到 `web/dist`。
+- **`web/public/data/*` 是生成产物，必须用 `node scripts/build-data.ts` 重建**（现已并入 `npm run build` 第一步）。它负责写入 `apps.json` 的 `shortcutCount` 与 `all.json`；漏跑会导致页面显示「0 条快捷键」、sitemap 少应用。
 - 部署：`cd web && npx wrangler pages deploy dist --project-name keyatlas`，免费子域 `keyatlas.pages.dev`（用户决定暂不上自定义域名）。
 - **前端 hover/focus 视觉一律用纯 CSS**（见全局 user rule `hover-use-css-not-js-RULE.md`），禁止用 JS state 切换 inline style。
 
@@ -101,6 +102,13 @@
 - **截图/promo 中的应用数、快捷键数一律用约数**：应用数 `200+`、快捷键数 `7900+`（实际 228 / 7924）。这样日常加数据不用改图，等超过约数上限时才需要调。
 - 精确数字只出现在数据校验/统计里，商店展示层禁止硬编码精确总数。
 - 素材唯一目录 `store-assets\`（旧的 `KeyAtlas-store-assets\` 已删除）。
+
+### AdSense 集成（2026-11-27）
+- 发布商 ID：`ca-pub-5917531740759375`。
+- 代码段放在 `web/index.html` 的 `<head>` 中，构建时由 `gen-static-pages.ts` 复制进全部静态页（改完必须 `npm run build`，不要只改 `dist`）。
+- `web/public/ads.txt` 存放授权行；构建后自动出现在 `dist/ads.txt`。
+- 网页端隐私政策：`web/public/privacy-policy.html`，线上 `https://keyatlas.pages.dev/privacy-policy`（Pages 会 308 掉 `.html`，链接一律写无后缀）；全站页脚有入口（i18n `footerPrivacy`）。
+- `gen-sitemap.ts` 在 vite build 之后才执行，必须同时写 `public/` 与 `dist/`，否则 dist 的 sitemap 落后一次构建。
 
 ### 自动部署规则
 - **每次代码改动后必须自动 deploy 到 Cloudflare Pages**，否则用户在网页端看不到最新改动。

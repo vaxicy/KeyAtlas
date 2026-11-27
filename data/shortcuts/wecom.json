@@ -1,173 +1,879 @@
 [
   {
-    "id": "wecom-screenshot",
+    "id": "wecom-main-panel",
     "appId": "wecom",
     "type": "software",
     "category": "productivity",
+    "source": "official",
     "name": {
-      "zh": "截屏（全局）",
-      "en": "Screenshot (global)"
+      "zh": "打开 / 隐藏主面板",
+      "en": "Show or hide main panel"
     },
     "description": {
-      "zh": "全局截屏（系统级，可在设置中自定义）",
-      "en": "Capture screen globally, customizable in settings"
+      "zh": "在任意界面唤出或隐藏企业微信主面板",
+      "en": "Show or hide the main WeCom panel"
     },
-    "windows": "Ctrl + Alt + A",
-    "mac": "⇧ ⌘ A",
-    "linux": "Ctrl + Alt + A",
+    "windows": "Shift + Alt + S",
+    "mac": "⇧ ⌘ W",
+    "linux": "—",
     "keywords": [
-      "截图",
-      "截屏",
-      "screenshot",
-      "capture"
+      "主面板",
+      "panel",
+      "唤出"
     ],
-    "pinyin": "jie ping （ quan ju ） jieping（quanju） j p （ q j ） jp（qj） jie tu   jie ping jietu jieping j t   j p jt jp"
+    "pinyin": "da kai   /   yin cang zhu mian ban dakai / yincangzhumianban d k   /   y c z m b dk / yczmb zhu mian ban   huan chu zhumianban huanchu z m b   h c zmb hc"
   },
   {
-    "id": "wecom-search",
+    "id": "wecom-close-window",
     "appId": "wecom",
     "type": "software",
     "category": "productivity",
+    "source": "official",
     "name": {
-      "zh": "搜索消息",
-      "en": "Search messages"
+      "zh": "关闭窗口",
+      "en": "Close window"
     },
     "description": {
-      "zh": "在聊天中搜索消息记录",
-      "en": "Search message history in chats"
+      "zh": "关闭当前聊天或子窗口",
+      "en": "Close the current window"
     },
-    "windows": "Ctrl + F",
-    "mac": "⌘ F",
-    "linux": "Ctrl + F",
+    "windows": "Alt + C / Esc / Ctrl + W",
+    "mac": "⌘ W",
+    "linux": "—",
     "keywords": [
-      "搜索",
-      "查找",
-      "search",
-      "find",
-      "消息"
+      "关闭",
+      "close"
     ],
-    "pinyin": "sou suo xiao xi sousuoxiaoxi s s x x ssxx sou suo   cha zhao   xiao xi sousuo chazhao xiaoxi s s   c z   x x ss cz xx"
+    "pinyin": "guan bi chuang kou guanbichuangkou g b c k gbck guan bi guanbi g b gb"
   },
   {
-    "id": "wecom-new-chat",
+    "id": "wecom-create-group",
     "appId": "wecom",
     "type": "software",
     "category": "productivity",
+    "source": "official",
     "name": {
-      "zh": "新建聊天窗口",
-      "en": "New chat window"
+      "zh": "创建群聊",
+      "en": "Create group chat"
     },
     "description": {
-      "zh": "发起新的聊天会话",
-      "en": "Start a new chat conversation"
+      "zh": "发起一个新的群聊",
+      "en": "Create a new group chat"
     },
     "windows": "Ctrl + N",
     "mac": "⌘ N",
-    "linux": "Ctrl + N",
+    "linux": "—",
     "keywords": [
-      "新建",
-      "会话",
-      "聊天",
-      "new",
-      "chat"
+      "群聊",
+      "group",
+      "新建"
     ],
-    "pinyin": "xin jian liao tian chuang kou xinjianliaotianchuangkou x j l t c k xjltck xin jian   hui hua   liao tian xinjian huihua liaotian x j   h h   l t xj hh lt"
+    "pinyin": "chuang jian qun liao chuangjianqunliao c j q l cjql qun liao   xin jian qunliao xinjian q l   x j ql xj"
   },
   {
-    "id": "wecom-send-message",
+    "id": "wecom-focus-search",
     "appId": "wecom",
     "type": "software",
     "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "激活搜索框",
+      "en": "Focus search box"
+    },
+    "description": {
+      "zh": "把光标移到会话搜索框",
+      "en": "Focus the conversation search box"
+    },
+    "windows": "Ctrl + F",
+    "mac": "⌘ F",
+    "linux": "—",
+    "keywords": [
+      "搜索",
+      "search"
+    ],
+    "pinyin": "ji huo sou suo kuang jihuosousuokuang j h s s k jhssk sou suo sousuo s s ss"
+  },
+  {
+    "id": "wecom-global-search",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "打开 / 关闭全局搜索",
+      "en": "Toggle global search"
+    },
+    "description": {
+      "zh": "在全局范围内搜索消息与联系人",
+      "en": "Search messages and contacts globally"
+    },
+    "windows": "Ctrl + Alt + F",
+    "mac": "⌘ ⌥ F",
+    "linux": "—",
+    "keywords": [
+      "全局搜索",
+      "search"
+    ],
+    "pinyin": "da kai   /   guan bi quan ju sou suo dakai / guanbiquanjusousuo d k   /   g b q j s s dk / gbqjss quan ju sou suo quanjusousuo q j s s qjss"
+  },
+  {
+    "id": "wecom-switch-tab",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "切换左侧 Tab",
+      "en": "Switch left tab"
+    },
+    "description": {
+      "zh": "用数字键切换到第 1–8 个左侧标签",
+      "en": "Switch to left tab 1–8"
+    },
+    "windows": "Ctrl + 1…8",
+    "mac": "⌘ 1…8",
+    "linux": "—",
+    "keywords": [
+      "标签",
+      "tab"
+    ],
+    "pinyin": "qie huan zuo ce   t a b qiehuanzuoce tab q h z c   t a b qhzc tab biao qian biaoqian b q bq"
+  },
+  {
+    "id": "wecom-next-tab",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "下一个左侧 Tab",
+      "en": "Next left tab"
+    },
+    "description": {
+      "zh": "切换到下一个左侧标签页",
+      "en": "Switch to the next left tab"
+    },
+    "windows": "Ctrl + Tab",
+    "mac": "⌃ Tab",
+    "linux": "—",
+    "keywords": [
+      "标签",
+      "next"
+    ],
+    "pinyin": "xia yi ge zuo ce   t a b xiayigezuoce tab x y g z c   t a b xygzc tab biao qian biaoqian b q bq"
+  },
+  {
+    "id": "wecom-prev-tab",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "上一个左侧 Tab",
+      "en": "Previous left tab"
+    },
+    "description": {
+      "zh": "切换到上一个左侧标签页",
+      "en": "Switch to the previous left tab"
+    },
+    "windows": "Ctrl + Shift + Tab",
+    "mac": "⇧ ⌃ Tab",
+    "linux": "—",
+    "keywords": [
+      "标签",
+      "previous"
+    ],
+    "pinyin": "shang yi ge zuo ce   t a b shangyigezuoce tab s y g z c   t a b sygzc tab biao qian biaoqian b q bq"
+  },
+  {
+    "id": "wecom-next-chat",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "下一个聊天",
+      "en": "Next chat"
+    },
+    "description": {
+      "zh": "在会话列表中向下切换",
+      "en": "Move to the next chat"
+    },
+    "windows": "↓ / Ctrl + ↓",
+    "mac": "↓",
+    "linux": "—",
+    "keywords": [
+      "聊天",
+      "next"
+    ],
+    "pinyin": "xia yi ge liao tian xiayigeliaotian x y g l t xyglt liao tian liaotian l t lt"
+  },
+  {
+    "id": "wecom-prev-chat",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "上一个聊天",
+      "en": "Previous chat"
+    },
+    "description": {
+      "zh": "在会话列表中向上切换",
+      "en": "Move to the previous chat"
+    },
+    "windows": "↑ / Ctrl + ↑",
+    "mac": "↑",
+    "linux": "—",
+    "keywords": [
+      "聊天",
+      "previous"
+    ],
+    "pinyin": "shang yi ge liao tian shangyigeliaotian s y g l t syglt liao tian liaotian l t lt"
+  },
+  {
+    "id": "wecom-next-unread",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "下一个未读聊天",
+      "en": "Next unread chat"
+    },
+    "description": {
+      "zh": "跳到下一个有未读消息的会话",
+      "en": "Jump to the next unread chat"
+    },
+    "windows": "Win + Alt + ↓",
+    "mac": "⌥ ⌘ ↓",
+    "linux": "—",
+    "keywords": [
+      "未读",
+      "unread"
+    ],
+    "pinyin": "xia yi ge wei du liao tian xiayigeweiduliaotian x y g w d l t xygwdlt wei du weidu w d wd"
+  },
+  {
+    "id": "wecom-prev-unread",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "上一个未读聊天",
+      "en": "Previous unread chat"
+    },
+    "description": {
+      "zh": "跳到上一个有未读消息的会话",
+      "en": "Jump to the previous unread chat"
+    },
+    "windows": "Win + Alt + ↑",
+    "mac": "⌥ ⌘ ↑",
+    "linux": "—",
+    "keywords": [
+      "未读",
+      "unread"
+    ],
+    "pinyin": "shang yi ge wei du liao tian shangyigeweiduliaotian s y g w d l t sygwdlt wei du weidu w d wd"
+  },
+  {
+    "id": "wecom-open-chat-window",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "新窗口打开当前聊天",
+      "en": "Open chat in new window"
+    },
+    "description": {
+      "zh": "把当前会话在新窗口打开",
+      "en": "Open the current chat in a new window"
+    },
+    "windows": "Ctrl + O",
+    "mac": "⌘ O",
+    "linux": "—",
+    "keywords": [
+      "新窗口",
+      "window"
+    ],
+    "pinyin": "xin chuang kou da kai dang qian liao tian xinchuangkoudakaidangqianliaotian x c k d k d q l t xckdkdqlt xin chuang kou xinchuangkou x c k xck"
+  },
+  {
+    "id": "wecom-list-top",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "到消息列表顶部",
+      "en": "Go to top of chat list"
+    },
+    "description": {
+      "zh": "跳到会话列表最上方",
+      "en": "Jump to the top of the chat list"
+    },
+    "windows": "Alt + Home",
+    "mac": "⌘ ↑",
+    "linux": "—",
+    "keywords": [
+      "顶部",
+      "top"
+    ],
+    "pinyin": "dao xiao xi lie biao ding bu daoxiaoxiliebiaodingbu d x x l b d b dxxlbdb ding bu dingbu d b db"
+  },
+  {
+    "id": "wecom-list-bottom",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "到消息列表底部",
+      "en": "Go to bottom of chat list"
+    },
+    "description": {
+      "zh": "跳到会话列表最下方",
+      "en": "Jump to the bottom of the chat list"
+    },
+    "windows": "Alt + End",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "底部",
+      "bottom"
+    ],
+    "pinyin": "dao xiao xi lie biao di bu daoxiaoxiliebiaodibu d x x l b d b dxxlbdb di bu dibu d b db"
+  },
+  {
+    "id": "wecom-mark-read",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "标为已读 / 未读",
+      "en": "Mark read or unread"
+    },
+    "description": {
+      "zh": "切换当前会话的已读状态",
+      "en": "Toggle read state of the current chat"
+    },
+    "windows": "Alt + U",
+    "mac": "⌘ U",
+    "linux": "—",
+    "keywords": [
+      "已读",
+      "read"
+    ],
+    "pinyin": "biao wei yi du   /   wei du biaoweiyidu / weidu b w y d   /   w d bwyd / wd yi du yidu y d yd"
+  },
+  {
+    "id": "wecom-flag-chat",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "标记 / 取消标记聊天",
+      "en": "Flag or unflag chat"
+    },
+    "description": {
+      "zh": "给当前会话加标记或取消标记",
+      "en": "Flag or unflag the current chat"
+    },
+    "windows": "Alt + T",
+    "mac": "⌘ T",
+    "linux": "—",
+    "keywords": [
+      "标记",
+      "flag"
+    ],
+    "pinyin": "biao ji   /   qu xiao biao ji liao tian biaoji / quxiaobiaojiliaotian b j   /   q x b j l t bj / qxbjlt biao ji biaoji b j bj"
+  },
+  {
+    "id": "wecom-mute-chat",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "免打扰 / 取消消息提醒",
+      "en": "Mute or unmute chat"
+    },
+    "description": {
+      "zh": "开关当前会话的消息提醒",
+      "en": "Toggle notifications for the current chat"
+    },
+    "windows": "Alt + R",
+    "mac": "⌘ ⇧ R",
+    "linux": "—",
+    "keywords": [
+      "免打扰",
+      "mute"
+    ],
+    "pinyin": "mian da rao   /   qu xiao xiao xi ti xing miandarao / quxiaoxiaoxitixing m d r   /   q x x x t x mdr / qxxxtx mian da rao miandarao m d r mdr"
+  },
+  {
+    "id": "wecom-hide-chat",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "不显示当前聊天",
+      "en": "Hide current chat"
+    },
+    "description": {
+      "zh": "把当前会话从列表中隐藏",
+      "en": "Hide the current chat from the list"
+    },
+    "windows": "Alt + D",
+    "mac": "⌘ ⇧ D",
+    "linux": "—",
+    "keywords": [
+      "隐藏",
+      "hide"
+    ],
+    "pinyin": "bu xian shi dang qian liao tian buxianshidangqianliaotian b x s d q l t bxsdqlt yin cang yincang y c yc"
+  },
+  {
+    "id": "wecom-scroll-up",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "向上查看聊天内容",
+      "en": "Scroll chat up"
+    },
+    "description": {
+      "zh": "向上翻看聊天记录",
+      "en": "Scroll up through the conversation"
+    },
+    "windows": "PageUp",
+    "mac": "PageUp",
+    "linux": "—",
+    "keywords": [
+      "滚动",
+      "scroll"
+    ],
+    "pinyin": "xiang shang cha kan liao tian nei rong xiangshangchakanliaotianneirong x s c k l t n r xsckltnr gun dong gundong g d gd"
+  },
+  {
+    "id": "wecom-scroll-down",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "向下查看聊天内容",
+      "en": "Scroll chat down"
+    },
+    "description": {
+      "zh": "向下翻看聊天记录",
+      "en": "Scroll down through the conversation"
+    },
+    "windows": "PageDown",
+    "mac": "PageDown",
+    "linux": "—",
+    "keywords": [
+      "滚动",
+      "scroll"
+    ],
+    "pinyin": "xiang xia cha kan liao tian nei rong xiangxiachakanliaotianneirong x x c k l t n r xxckltnr gun dong gundong g d gd"
+  },
+  {
+    "id": "wecom-send",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
     "name": {
       "zh": "发送消息",
       "en": "Send message"
     },
     "description": {
-      "zh": "发送消息（可在设置中切换回车或 Ctrl+Enter 发送）",
-      "en": "Send message (configurable: Enter or Ctrl+Enter in settings)"
+      "zh": "发送输入框中的内容",
+      "en": "Send the message"
     },
-    "windows": "Enter 或 Ctrl + Enter",
-    "mac": "Enter 或 ⌘ Enter",
-    "linux": "Enter 或 Ctrl + Enter",
+    "windows": "Enter / Ctrl + Enter",
+    "mac": "Enter / ⌘ Enter",
+    "linux": "—",
     "keywords": [
       "发送",
-      "消息",
-      "send",
-      "message"
+      "send"
     ],
-    "pinyin": "fa song xiao xi fasongxiaoxi f s x x fsxx fa song   xiao xi fasong xiaoxi f s   x x fs xx"
+    "pinyin": "fa song xiao xi fasongxiaoxi f s x x fsxx fa song fasong f s fs"
   },
   {
-    "id": "wecom-switch-chat",
+    "id": "wecom-screenshot",
     "appId": "wecom",
     "type": "software",
     "category": "productivity",
+    "source": "official",
     "name": {
-      "zh": "切换聊天窗口",
-      "en": "Switch chat window"
+      "zh": "截屏",
+      "en": "Screenshot"
     },
     "description": {
-      "zh": "在不同聊天窗口之间快速切换",
-      "en": "Quickly switch between chat windows"
+      "zh": "截取屏幕并可直接标注发送",
+      "en": "Capture the screen and annotate it"
     },
-    "windows": "Ctrl + Tab",
-    "mac": "⌃ Tab",
-    "linux": "Ctrl + Tab",
+    "windows": "Shift + Alt + A",
+    "mac": "⇧ ⌘ A",
+    "linux": "—",
     "keywords": [
-      "切换",
-      "聊天",
-      "switch",
-      "chat",
-      "tab"
+      "截图",
+      "截屏",
+      "screenshot"
     ],
-    "pinyin": "qie huan liao tian chuang kou qiehuanliaotianchuangkou q h l t c k qhltck qie huan   liao tian qiehuan liaotian q h   l t qh lt"
+    "pinyin": "jie ping jieping j p jp jie tu   jie ping jietu jieping j t   j p jt jp"
   },
   {
-    "id": "wecom-jump-tab",
+    "id": "wecom-emoji-panel",
     "appId": "wecom",
     "type": "software",
     "category": "productivity",
+    "source": "official",
     "name": {
-      "zh": "切换标签页",
-      "en": "Switch tab"
+      "zh": "打开 / 关闭表情面板",
+      "en": "Toggle emoji panel"
     },
     "description": {
-      "zh": "跳转到导航栏指定数字标签页",
-      "en": "Jump to the tab at the given number position"
+      "zh": "在输入框打开或关闭表情面板",
+      "en": "Toggle the emoji panel"
     },
-    "windows": "Ctrl + 1~9",
-    "mac": "⌘ 1~9",
-    "linux": "Ctrl + 1~9",
+    "windows": "Ctrl + R",
+    "mac": "—",
+    "linux": "—",
     "keywords": [
-      "标签页",
-      "切换",
-      "tab",
-      "jump"
+      "表情",
+      "emoji"
     ],
-    "pinyin": "qie huan biao qian ye qiehuanbiaoqianye q h b q y qhbqy biao qian ye   qie huan biaoqianye qiehuan b q y   q h bqy qh"
+    "pinyin": "da kai   /   guan bi biao qing mian ban dakai / guanbibiaoqingmianban d k   /   g b b q m b dk / gbbqmb biao qing biaoqing b q bq"
   },
   {
-    "id": "wecom-close-chat",
+    "id": "wecom-message-history",
     "appId": "wecom",
     "type": "software",
     "category": "productivity",
+    "source": "official",
     "name": {
-      "zh": "关闭聊天",
-      "en": "Close chat"
+      "zh": "打开 / 关闭消息记录",
+      "en": "Toggle message history"
     },
     "description": {
-      "zh": "关闭当前聊天窗口",
-      "en": "Close the current chat window"
+      "zh": "打开当前会话的消息记录面板",
+      "en": "Open the message history panel"
     },
-    "windows": "Ctrl + W",
-    "mac": "⌘ W",
-    "linux": "Ctrl + W",
+    "windows": "Alt + H",
+    "mac": "⇧ ⌘ H",
+    "linux": "—",
     "keywords": [
-      "关闭",
-      "聊天",
-      "close",
-      "chat"
+      "消息记录",
+      "history"
     ],
-    "pinyin": "guan bi liao tian guanbiliaotian g b l t gblt guan bi   liao tian guanbi liaotian g b   l t gb lt"
+    "pinyin": "da kai   /   guan bi xiao xi ji lu dakai / guanbixiaoxijilu d k   /   g b x x j l dk / gbxxjl xiao xi ji lu xiaoxijilu x x j l xxjl"
+  },
+  {
+    "id": "wecom-newline",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "换行",
+      "en": "New line"
+    },
+    "description": {
+      "zh": "在输入框中换行而不发送",
+      "en": "Insert a line break without sending"
+    },
+    "windows": "Shift + Enter",
+    "mac": "⇧ Enter",
+    "linux": "—",
+    "keywords": [
+      "换行",
+      "newline"
+    ],
+    "pinyin": "huan hang huanhang h h hh huan hang huanhang h h hh"
+  },
+  {
+    "id": "wecom-copy",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "复制内容",
+      "en": "Copy"
+    },
+    "description": {
+      "zh": "复制选中的文字或消息",
+      "en": "Copy the selection"
+    },
+    "windows": "Ctrl + C / Ctrl + Insert",
+    "mac": "⌘ C",
+    "linux": "—",
+    "keywords": [
+      "复制",
+      "copy"
+    ],
+    "pinyin": "fu zhi nei rong fuzhineirong f z n r fznr fu zhi fuzhi f z fz"
+  },
+  {
+    "id": "wecom-paste",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "粘贴内容",
+      "en": "Paste"
+    },
+    "description": {
+      "zh": "粘贴剪贴板内容",
+      "en": "Paste from clipboard"
+    },
+    "windows": "Ctrl + V / Shift + Insert",
+    "mac": "⌘ V",
+    "linux": "—",
+    "keywords": [
+      "粘贴",
+      "paste"
+    ],
+    "pinyin": "nian tie nei rong niantieneirong n t n r ntnr nian tie niantie n t nt"
+  },
+  {
+    "id": "wecom-cut",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "剪切内容",
+      "en": "Cut"
+    },
+    "description": {
+      "zh": "剪切选中的内容",
+      "en": "Cut the selection"
+    },
+    "windows": "Ctrl + X / Shift + Delete",
+    "mac": "⌘ X",
+    "linux": "—",
+    "keywords": [
+      "剪切",
+      "cut"
+    ],
+    "pinyin": "jian qie nei rong jianqieneirong j q n r jqnr jian qie jianqie j q jq"
+  },
+  {
+    "id": "wecom-undo",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "撤销",
+      "en": "Undo"
+    },
+    "description": {
+      "zh": "撤销输入框中的上一步操作",
+      "en": "Undo the last edit"
+    },
+    "windows": "Ctrl + Z / Alt + Backspace",
+    "mac": "⌘ Z",
+    "linux": "—",
+    "keywords": [
+      "撤销",
+      "undo"
+    ],
+    "pinyin": "che xiao chexiao c x cx che xiao chexiao c x cx"
+  },
+  {
+    "id": "wecom-redo",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "重做",
+      "en": "Redo"
+    },
+    "description": {
+      "zh": "重做被撤销的输入操作",
+      "en": "Redo the last undone edit"
+    },
+    "windows": "Ctrl + Y",
+    "mac": "⇧ ⌘ Z",
+    "linux": "—",
+    "keywords": [
+      "重做",
+      "redo"
+    ],
+    "pinyin": "zhong zuo zhongzuo z z zz zhong zuo zhongzuo z z zz"
+  },
+  {
+    "id": "wecom-next-word",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "移到下一个单词",
+      "en": "Next word"
+    },
+    "description": {
+      "zh": "把输入光标移到下一个单词起始处",
+      "en": "Move the caret to the next word"
+    },
+    "windows": "Ctrl + →",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "光标",
+      "word"
+    ],
+    "pinyin": "yi dao xia yi ge dan ci yidaoxiayigedanci y d x y g d c ydxygdc guang biao guangbiao g b gb"
+  },
+  {
+    "id": "wecom-prev-word",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "移到上一个单词",
+      "en": "Previous word"
+    },
+    "description": {
+      "zh": "把输入光标移到上一个单词起始处",
+      "en": "Move the caret to the previous word"
+    },
+    "windows": "Ctrl + ←",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "光标",
+      "word"
+    ],
+    "pinyin": "yi dao shang yi ge dan ci yidaoshangyigedanci y d s y g d c ydsygdc guang biao guangbiao g b gb"
+  },
+  {
+    "id": "wecom-line-start",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "移到段落起始",
+      "en": "Start of line"
+    },
+    "description": {
+      "zh": "把光标移到当前段落开头",
+      "en": "Move the caret to the start of the line"
+    },
+    "windows": "Home",
+    "mac": "⌘ ←",
+    "linux": "—",
+    "keywords": [
+      "行首",
+      "home"
+    ],
+    "pinyin": "yi dao duan luo qi shi yidaoduanluoqishi y d d l q s yddlqs hang shou hangshou h s hs"
+  },
+  {
+    "id": "wecom-line-end",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "移到段落结尾",
+      "en": "End of line"
+    },
+    "description": {
+      "zh": "把光标移到当前段落末尾",
+      "en": "Move the caret to the end of the line"
+    },
+    "windows": "End",
+    "mac": "⌘ →",
+    "linux": "—",
+    "keywords": [
+      "行尾",
+      "end"
+    ],
+    "pinyin": "yi dao duan luo jie wei yidaoduanluojiewei y d d l j w yddljw hang wei hangwei h w hw"
+  },
+  {
+    "id": "wecom-doc-start",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "移到全部内容起始",
+      "en": "Start of content"
+    },
+    "description": {
+      "zh": "把光标移到输入框内容开头",
+      "en": "Move the caret to the start of the content"
+    },
+    "windows": "Ctrl + Home",
+    "mac": "⌘ ↑",
+    "linux": "—",
+    "keywords": [
+      "开头",
+      "home"
+    ],
+    "pinyin": "yi dao quan bu nei rong qi shi yidaoquanbuneirongqishi y d q b n r q s ydqbnrqs kai tou kaitou k t kt"
+  },
+  {
+    "id": "wecom-doc-end",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "移到全部内容结尾",
+      "en": "End of content"
+    },
+    "description": {
+      "zh": "把光标移到输入框内容末尾",
+      "en": "Move the caret to the end of the content"
+    },
+    "windows": "Ctrl + End",
+    "mac": "⌘ ↓",
+    "linux": "—",
+    "keywords": [
+      "结尾",
+      "end"
+    ],
+    "pinyin": "yi dao quan bu nei rong jie wei yidaoquanbuneirongjiewei y d q b n r j w ydqbnrjw jie wei jiewei j w jw"
+  },
+  {
+    "id": "wecom-multi-select",
+    "appId": "wecom",
+    "type": "software",
+    "category": "productivity",
+    "source": "official",
+    "name": {
+      "zh": "多选成员",
+      "en": "Multi-select members"
+    },
+    "description": {
+      "zh": "用组合键一次选择多个成员",
+      "en": "Select multiple members"
+    },
+    "windows": "Ctrl + 单击 / Shift + 单击",
+    "mac": "⌘ + 单击",
+    "linux": "—",
+    "keywords": [
+      "多选",
+      "select"
+    ],
+    "pinyin": "duo xuan cheng yuan duoxuanchengyuan d x c y dxcy duo xuan duoxuan d x dx"
   }
 ]

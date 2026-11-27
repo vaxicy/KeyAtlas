@@ -12,6 +12,7 @@
 - 每个应用 = `data/shortcuts/<id>.json`（含 `pinyin` 字段，手写）+ `apps.json` 注册 1 条。
 - **截图用完即删**：临时截图（CaptureX 等）完成核验/参考后立即删除，不留在项目目录里。
 - `pinyin` 字段由 `npm run gen:pinyin`（`scripts/gen-pinyin.js`，依赖 `pinyin-pro`）自动生成，写入所有 shortcut JSON 文件。新增/修改 shortcut 数据后运行一次即可。
+- **`data/search.json` 是扩展端搜索索引，必须用 `npm run gen:search` 重建**；漏跑会导致扩展搜不到新增条目（网页端不受影响，网页由 `web/scripts/build-data.ts` 另建）。
 - 软件列表字母分组逻辑（`js/app.js`）：优先用 `a.sortKey[0]`，fallback 到 `a.name.en[0]`，再兜底 `#` 组。中文名应用**必须设 `sortKey` 且值为拼音首字母罗马化**（如 企业微信→Qiye→Q、剪映→Jianying→J），不能用汉字首字或英文名首字母（WeCom 的 W 是错的）。详见全局 user rule `apps-sortkey-pinyin-rule.md`。
 
 ## 快捷键数据来源核实状态（2026-07-14 更新）

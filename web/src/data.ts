@@ -1,5 +1,8 @@
 import type { AllData, App, Shortcut } from './types';
 
+/** 数据最近一次更新的日期，首页展示用；每次补充数据后手动改这里。 */
+export const DATA_UPDATED = '2026-11-28';
+
 let cachedApps: App[] | null = null;
 let cachedSearchData: AllData | null = null;
 let appsInflight: Promise<App[]> | null = null;

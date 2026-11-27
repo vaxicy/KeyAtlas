@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { t, getCategoryName, useLangState, getLang } from '../i18n';
-import { loadApps, loadAppShortcuts, getCategories } from '../data';
+import { loadApps, loadAppShortcuts, getCategories, DATA_UPDATED } from '../data';
 import SearchBar from '../components/SearchBar';
 import ShortcutCard from '../components/ShortcutCard';
 import AppCard from '../components/AppCard';
@@ -83,7 +83,7 @@ export default function Home() {
           <span className="ka-stat-pill">{t('statApps', { count: String(apps.length) })}</span>
           <span className="ka-stat-pill">{t('statShortcuts', { count: String(totalShortcuts) })}</span>
           <span className="ka-stat-pill">{lang === 'zh' ? '官方 / 社区来源' : 'Official / community sources'}</span>
-          <span className="ka-stat-pill">{lang === 'zh' ? '更新于 2026-07-17' : 'Updated 2026-07-17'}</span>
+          <span className="ka-stat-pill">{lang === 'zh' ? `更新于 ${DATA_UPDATED}` : `Updated ${DATA_UPDATED}`}</span>
         </div>
       </div>
 

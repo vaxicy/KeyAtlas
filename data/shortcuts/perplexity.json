@@ -297,5 +297,28 @@
       "forward"
     ],
     "pinyin": "qian jin qianjin q j qj qian jin qianjin q j qj"
+  },
+  {
+    "id": "perplexity-copy",
+    "source": "ai",
+    "name": {
+      "zh": "复制回答",
+      "en": "Copy answer"
+    },
+    "description": {
+      "zh": "复制当前回答内容",
+      "en": "Copy the current answer"
+    },
+    "windows": "Ctrl + C",
+    "mac": "⌘ C",
+    "linux": "Ctrl + C",
+    "keywords": [
+      "复制",
+      "copy"
+    ],
+    "appId": "perplexity",
+    "category": "ai",
+    "type": "software",
+    "pinyin": "fu zhi hui da fuzhihuida f z h d fzhd fu zhi fuzhi f z fz"
   }
 ]

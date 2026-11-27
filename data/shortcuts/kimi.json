@@ -263,5 +263,51 @@
       "主题"
     ],
     "pinyin": "zhu ti zhuti z t zt zhu ti zhuti z t zt"
+  },
+  {
+    "id": "kimi-stop",
+    "source": "ai",
+    "name": {
+      "zh": "停止生成",
+      "en": "Stop generating"
+    },
+    "description": {
+      "zh": "停止当前回答",
+      "en": "Stop the current response"
+    },
+    "windows": "Esc",
+    "mac": "Esc",
+    "linux": "Esc",
+    "keywords": [
+      "停止",
+      "stop"
+    ],
+    "appId": "kimi",
+    "category": "ai",
+    "type": "software",
+    "pinyin": "ting zhi sheng cheng tingzhishengcheng t z s c tzsc ting zhi tingzhi t z tz"
+  },
+  {
+    "id": "kimi-shortcuts",
+    "source": "ai",
+    "name": {
+      "zh": "查看快捷键",
+      "en": "Show shortcuts"
+    },
+    "description": {
+      "zh": "打开快捷键说明",
+      "en": "Open the shortcut list"
+    },
+    "windows": "?",
+    "mac": "?",
+    "linux": "?",
+    "keywords": [
+      "帮助",
+      "shortcuts"
+    ],
+    "appId": "kimi",
+    "category": "ai",
+    "type": "software",
+    "pinyin": "cha kan kuai jie jian chakankuaijiejian c k k j j ckkjj bang zhu bangzhu b z bz"
   }
 ]

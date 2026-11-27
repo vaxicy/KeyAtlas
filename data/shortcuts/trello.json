@@ -283,5 +283,281 @@
       "恢复"
     ],
     "pinyin": "zhong zuo zhongzuo z z zz zhong zuo   hui fu zhongzuo huifu z z   h f zz hf"
+  },
+  {
+    "id": "trello-toggle-labels",
+    "source": "ai",
+    "name": {
+      "zh": "显示 / 隐藏标签名",
+      "en": "Toggle label names"
+    },
+    "description": {
+      "zh": "在看板上显示或隐藏标签文字",
+      "en": "Show or hide label names on the board"
+    },
+    "windows": ";",
+    "mac": ";",
+    "linux": ";",
+    "keywords": [
+      "标签",
+      "label"
+    ],
+    "appId": "trello",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "xian shi   /   yin cang biao qian ming xianshi / yincangbiaoqianming x s   /   y c b q m xs / ycbqm biao qian biaoqian b q bq"
+  },
+  {
+    "id": "trello-labels",
+    "source": "ai",
+    "name": {
+      "zh": "标签菜单",
+      "en": "Labels menu"
+    },
+    "description": {
+      "zh": "打开标签选择菜单",
+      "en": "Open the labels menu"
+    },
+    "windows": "L",
+    "mac": "L",
+    "linux": "L",
+    "keywords": [
+      "标签",
+      "label"
+    ],
+    "appId": "trello",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "biao qian cai dan biaoqiancaidan b q c d bqcd biao qian biaoqian b q bq"
+  },
+  {
+    "id": "trello-due-date",
+    "source": "ai",
+    "name": {
+      "zh": "设置截止日期",
+      "en": "Set due date"
+    },
+    "description": {
+      "zh": "为当前卡片添加截止日期",
+      "en": "Add a due date to the card"
+    },
+    "windows": "D",
+    "mac": "D",
+    "linux": "D",
+    "keywords": [
+      "日期",
+      "due date"
+    ],
+    "appId": "trello",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "she zhi jie zhi ri qi shezhijiezhiriqi s z j z r q szjzrq ri qi riqi r q rq"
+  },
+  {
+    "id": "trello-members",
+    "source": "ai",
+    "name": {
+      "zh": "添加 / 移除成员",
+      "en": "Add or remove members"
+    },
+    "description": {
+      "zh": "打开成员菜单",
+      "en": "Open the members menu"
+    },
+    "windows": "M",
+    "mac": "M",
+    "linux": "M",
+    "keywords": [
+      "成员",
+      "members"
+    ],
+    "appId": "trello",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "tian jia   /   yi chu cheng yuan tianjia / yichuchengyuan t j   /   y c c y tj / yccy cheng yuan chengyuan c y cy"
+  },
+  {
+    "id": "trello-assign-self",
+    "source": "ai",
+    "name": {
+      "zh": "指派给自己",
+      "en": "Assign to yourself"
+    },
+    "description": {
+      "zh": "把当前卡片指派给自己",
+      "en": "Assign the card to yourself"
+    },
+    "windows": "Space",
+    "mac": "Space",
+    "linux": "Space",
+    "keywords": [
+      "指派",
+      "assign"
+    ],
+    "appId": "trello",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "zhi pai gei zi ji zhipaigeiziji z p g z j zpgzj zhi pai zhipai z p zp"
+  },
+  {
+    "id": "trello-edit-card",
+    "source": "ai",
+    "name": {
+      "zh": "编辑卡片",
+      "en": "Edit card"
+    },
+    "description": {
+      "zh": "打开卡片详情进行编辑",
+      "en": "Open the card for editing"
+    },
+    "windows": "E",
+    "mac": "E",
+    "linux": "E",
+    "keywords": [
+      "编辑",
+      "edit"
+    ],
+    "appId": "trello",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "bian ji ka pian bianjikapian b j k p bjkp bian ji bianji b j bj"
+  },
+  {
+    "id": "trello-quick-view",
+    "source": "ai",
+    "name": {
+      "zh": "快速查看",
+      "en": "Quick view"
+    },
+    "description": {
+      "zh": "快速浏览看板上的卡片",
+      "en": "Quickly cycle through cards"
+    },
+    "windows": "Q",
+    "mac": "Q",
+    "linux": "Q",
+    "keywords": [
+      "查看",
+      "quick view"
+    ],
+    "appId": "trello",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "kuai su cha kan kuaisuchakan k s c k ksck cha kan chakan c k ck"
+  },
+  {
+    "id": "trello-vote",
+    "source": "ai",
+    "name": {
+      "zh": "投票",
+      "en": "Vote"
+    },
+    "description": {
+      "zh": "为当前卡片投票",
+      "en": "Vote on the card"
+    },
+    "windows": "V",
+    "mac": "V",
+    "linux": "V",
+    "keywords": [
+      "投票",
+      "vote"
+    ],
+    "appId": "trello",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "tou piao toupiao t p tp tou piao toupiao t p tp"
+  },
+  {
+    "id": "trello-move-left",
+    "source": "ai",
+    "name": {
+      "zh": "移到左侧列表",
+      "en": "Move to left list"
+    },
+    "description": {
+      "zh": "把卡片移到相邻的左侧列表",
+      "en": "Move the card to the previous list"
+    },
+    "windows": ",",
+    "mac": ",",
+    "linux": ",",
+    "keywords": [
+      "移动",
+      "move"
+    ],
+    "appId": "trello",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "yi dao zuo ce lie biao yidaozuoceliebiao y d z c l b ydzclb yi dong yidong y d yd"
+  },
+  {
+    "id": "trello-move-right",
+    "source": "ai",
+    "name": {
+      "zh": "移到右侧列表",
+      "en": "Move to right list"
+    },
+    "description": {
+      "zh": "把卡片移到相邻的右侧列表",
+      "en": "Move the card to the next list"
+    },
+    "windows": ".",
+    "mac": ".",
+    "linux": ".",
+    "keywords": [
+      "移动",
+      "move"
+    ],
+    "appId": "trello",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "yi dao you ce lie biao yidaoyouceliebiao y d y c l b ydyclb yi dong yidong y d yd"
+  },
+  {
+    "id": "trello-save",
+    "source": "ai",
+    "name": {
+      "zh": "保存并打开卡片",
+      "en": "Save and open card"
+    },
+    "description": {
+      "zh": "保存卡片并进入详情页",
+      "en": "Save the card and open its detail"
+    },
+    "windows": "Ctrl + Enter",
+    "mac": "⌘ Enter",
+    "linux": "Ctrl + Enter",
+    "keywords": [
+      "保存",
+      "save"
+    ],
+    "appId": "trello",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "bao cun bing da kai ka pian baocunbingdakaikapian b c b d k k p bcbdkkp bao cun baocun b c bc"
+  },
+  {
+    "id": "trello-close",
+    "source": "ai",
+    "name": {
+      "zh": "关闭弹窗",
+      "en": "Close dialog"
+    },
+    "description": {
+      "zh": "关闭当前卡片或菜单",
+      "en": "Close the current card or menu"
+    },
+    "windows": "Esc",
+    "mac": "Esc",
+    "linux": "Esc",
+    "keywords": [
+      "关闭",
+      "close"
+    ],
+    "appId": "trello",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "guan bi tan chuang guanbitanchuang g b t c gbtc guan bi guanbi g b gb"
   }
 ]

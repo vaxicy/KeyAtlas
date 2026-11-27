@@ -1,0 +1,222 @@
+[
+  {
+    "id": "po-save",
+    "name": {
+      "zh": "保存",
+      "en": "Save"
+    },
+    "description": {
+      "zh": "保存当前图表",
+      "en": "Save the current diagram"
+    },
+    "windows": "Ctrl + S",
+    "mac": "⌘ S",
+    "linux": "Ctrl + S",
+    "keywords": [
+      "保存",
+      "save"
+    ],
+    "appId": "processon",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "bao cun baocun b c bc bao cun baocun b c bc"
+  },
+  {
+    "id": "po-undo",
+    "name": {
+      "zh": "撤销",
+      "en": "Undo"
+    },
+    "description": {
+      "zh": "撤销上一步操作",
+      "en": "Undo the last action"
+    },
+    "windows": "Ctrl + Z",
+    "mac": "⌘ Z",
+    "linux": "Ctrl + Z",
+    "keywords": [
+      "撤销",
+      "undo"
+    ],
+    "appId": "processon",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "che xiao chexiao c x cx che xiao chexiao c x cx"
+  },
+  {
+    "id": "po-redo",
+    "name": {
+      "zh": "重做",
+      "en": "Redo"
+    },
+    "description": {
+      "zh": "重做被撤销的操作",
+      "en": "Redo the last undone action"
+    },
+    "windows": "Ctrl + Y",
+    "mac": "⌘ Y",
+    "linux": "Ctrl + Y",
+    "keywords": [
+      "重做",
+      "redo"
+    ],
+    "appId": "processon",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "zhong zuo zhongzuo z z zz zhong zuo zhongzuo z z zz"
+  },
+  {
+    "id": "po-copy",
+    "name": {
+      "zh": "复制",
+      "en": "Copy"
+    },
+    "description": {
+      "zh": "复制选中的图形",
+      "en": "Copy the selected shape"
+    },
+    "windows": "Ctrl + C",
+    "mac": "⌘ C",
+    "linux": "Ctrl + C",
+    "keywords": [
+      "复制",
+      "copy"
+    ],
+    "appId": "processon",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "fu zhi fuzhi f z fz fu zhi fuzhi f z fz"
+  },
+  {
+    "id": "po-paste",
+    "name": {
+      "zh": "粘贴",
+      "en": "Paste"
+    },
+    "description": {
+      "zh": "粘贴剪贴板中的图形",
+      "en": "Paste a shape"
+    },
+    "windows": "Ctrl + V",
+    "mac": "⌘ V",
+    "linux": "Ctrl + V",
+    "keywords": [
+      "粘贴",
+      "paste"
+    ],
+    "appId": "processon",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "nian tie niantie n t nt nian tie niantie n t nt"
+  },
+  {
+    "id": "po-delete",
+    "name": {
+      "zh": "删除",
+      "en": "Delete"
+    },
+    "description": {
+      "zh": "删除选中的图形",
+      "en": "Delete the selected shape"
+    },
+    "windows": "Delete",
+    "mac": "Delete",
+    "linux": "Delete",
+    "keywords": [
+      "删除",
+      "delete"
+    ],
+    "appId": "processon",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "shan chu shanchu s c sc shan chu shanchu s c sc"
+  },
+  {
+    "id": "po-select-all",
+    "name": {
+      "zh": "全选",
+      "en": "Select all"
+    },
+    "description": {
+      "zh": "选中画布上所有图形",
+      "en": "Select all shapes"
+    },
+    "windows": "Ctrl + A",
+    "mac": "⌘ A",
+    "linux": "Ctrl + A",
+    "keywords": [
+      "全选",
+      "select all"
+    ],
+    "appId": "processon",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "quan xuan quanxuan q x qx quan xuan quanxuan q x qx"
+  },
+  {
+    "id": "po-duplicate",
+    "name": {
+      "zh": "复制图形",
+      "en": "Duplicate"
+    },
+    "description": {
+      "zh": "原地复制选中图形",
+      "en": "Duplicate the selection"
+    },
+    "windows": "Ctrl + D",
+    "mac": "⌘ D",
+    "linux": "Ctrl + D",
+    "keywords": [
+      "复制",
+      "duplicate"
+    ],
+    "appId": "processon",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "fu zhi tu xing fuzhituxing f z t x fztx fu zhi fuzhi f z fz"
+  },
+  {
+    "id": "po-group",
+    "name": {
+      "zh": "组合",
+      "en": "Group"
+    },
+    "description": {
+      "zh": "把选中图形编为一组",
+      "en": "Group the selected shapes"
+    },
+    "windows": "Ctrl + G",
+    "mac": "⌘ G",
+    "linux": "Ctrl + G",
+    "keywords": [
+      "组合",
+      "group"
+    ],
+    "appId": "processon",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "zu he zuhe z h zh zu he zuhe z h zh"
+  },
+  {
+    "id": "po-find",
+    "name": {
+      "zh": "查找",
+      "en": "Find"
+    },
+    "description": {
+      "zh": "在图表中查找文字",
+      "en": "Find text in the diagram"
+    },
+    "windows": "Ctrl + F",
+    "mac": "⌘ F",
+    "linux": "Ctrl + F",
+    "keywords": [
+      "查找",
+      "find"
+    ],
+    "appId": "processon",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "cha zhao chazhao c z cz cha zhao chazhao c z cz"
+  }
+]

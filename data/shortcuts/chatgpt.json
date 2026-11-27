@@ -441,5 +441,51 @@
       "关闭应用"
     ],
     "pinyin": "tui chu ying yong tuichuyingyong t c y y tcyy tui chu   guan bi ying yong tuichu guanbiyingyong t c   g b y y tc gbyy"
+  },
+  {
+    "id": "chatgpt-search-chats",
+    "source": "ai",
+    "name": {
+      "zh": "搜索对话",
+      "en": "Search chats"
+    },
+    "description": {
+      "zh": "搜索历史对话记录",
+      "en": "Search your chat history"
+    },
+    "windows": "Ctrl + K",
+    "mac": "⌘ K",
+    "linux": "Ctrl + K",
+    "keywords": [
+      "搜索",
+      "search"
+    ],
+    "appId": "chatgpt",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "sou suo dui hua sousuoduihua s s d h ssdh sou suo sousuo s s ss"
+  },
+  {
+    "id": "chatgpt-edit-last",
+    "source": "ai",
+    "name": {
+      "zh": "编辑上一条消息",
+      "en": "Edit last message"
+    },
+    "description": {
+      "zh": "回到自己上一条消息修改",
+      "en": "Edit your previous message"
+    },
+    "windows": "↑",
+    "mac": "↑",
+    "linux": "↑",
+    "keywords": [
+      "编辑",
+      "edit"
+    ],
+    "appId": "chatgpt",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "bian ji shang yi tiao xiao xi bianjishangyitiaoxiaoxi b j s y t x x bjsytxx bian ji bianji b j bj"
   }
 ]

@@ -1,0 +1,266 @@
+[
+  {
+    "id": "yuque-new-doc",
+    "name": {
+      "zh": "新建文档",
+      "en": "New document"
+    },
+    "description": {
+      "zh": "在知识库中新建文档",
+      "en": "Create a new document"
+    },
+    "windows": "Ctrl + N",
+    "mac": "⌘ N",
+    "linux": "Ctrl + N",
+    "keywords": [
+      "新建",
+      "new"
+    ],
+    "appId": "yuque",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "xin jian wen dang xinjianwendang x j w d xjwd xin jian xinjian x j xj"
+  },
+  {
+    "id": "yuque-save",
+    "name": {
+      "zh": "保存",
+      "en": "Save"
+    },
+    "description": {
+      "zh": "保存当前文档",
+      "en": "Save the document"
+    },
+    "windows": "Ctrl + S",
+    "mac": "⌘ S",
+    "linux": "Ctrl + S",
+    "keywords": [
+      "保存",
+      "save"
+    ],
+    "appId": "yuque",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "bao cun baocun b c bc bao cun baocun b c bc"
+  },
+  {
+    "id": "yuque-bold",
+    "name": {
+      "zh": "加粗",
+      "en": "Bold"
+    },
+    "description": {
+      "zh": "把选中文本加粗",
+      "en": "Bold the selection"
+    },
+    "windows": "Ctrl + B",
+    "mac": "⌘ B",
+    "linux": "Ctrl + B",
+    "keywords": [
+      "加粗",
+      "bold"
+    ],
+    "appId": "yuque",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "jia cu jiacu j c jc jia cu jiacu j c jc"
+  },
+  {
+    "id": "yuque-italic",
+    "name": {
+      "zh": "斜体",
+      "en": "Italic"
+    },
+    "description": {
+      "zh": "把选中文本设为斜体",
+      "en": "Italicize the selection"
+    },
+    "windows": "Ctrl + I",
+    "mac": "⌘ I",
+    "linux": "Ctrl + I",
+    "keywords": [
+      "斜体",
+      "italic"
+    ],
+    "appId": "yuque",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "xie ti xieti x t xt xie ti xieti x t xt"
+  },
+  {
+    "id": "yuque-underline",
+    "name": {
+      "zh": "下划线",
+      "en": "Underline"
+    },
+    "description": {
+      "zh": "给选中文本加下划线",
+      "en": "Underline the selection"
+    },
+    "windows": "Ctrl + U",
+    "mac": "⌘ U",
+    "linux": "Ctrl + U",
+    "keywords": [
+      "下划线",
+      "underline"
+    ],
+    "appId": "yuque",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "xia hua xian xiahuaxian x h x xhx xia hua xian xiahuaxian x h x xhx"
+  },
+  {
+    "id": "yuque-link",
+    "name": {
+      "zh": "插入链接",
+      "en": "Insert link"
+    },
+    "description": {
+      "zh": "为选中文字添加链接",
+      "en": "Insert a link"
+    },
+    "windows": "Ctrl + K",
+    "mac": "⌘ K",
+    "linux": "Ctrl + K",
+    "keywords": [
+      "链接",
+      "link"
+    ],
+    "appId": "yuque",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "cha ru lian jie charulianjie c r l j crlj lian jie lianjie l j lj"
+  },
+  {
+    "id": "yuque-code",
+    "name": {
+      "zh": "行内代码",
+      "en": "Inline code"
+    },
+    "description": {
+      "zh": "把选中文本变为行内代码",
+      "en": "Turn the selection into inline code"
+    },
+    "windows": "Ctrl + E",
+    "mac": "⌘ E",
+    "linux": "Ctrl + E",
+    "keywords": [
+      "代码",
+      "code"
+    ],
+    "appId": "yuque",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "xing nei dai ma xingneidaima x n d m xndm dai ma daima d m dm"
+  },
+  {
+    "id": "yuque-h1",
+    "name": {
+      "zh": "一级标题",
+      "en": "Heading 1"
+    },
+    "description": {
+      "zh": "把当前段落设为一级标题",
+      "en": "Apply heading 1"
+    },
+    "windows": "Ctrl + Alt + 1",
+    "mac": "⌥ ⌘ 1",
+    "linux": "Ctrl + Alt + 1",
+    "keywords": [
+      "标题",
+      "heading"
+    ],
+    "appId": "yuque",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "yi ji biao ti yijibiaoti y j b t yjbt biao ti biaoti b t bt"
+  },
+  {
+    "id": "yuque-h2",
+    "name": {
+      "zh": "二级标题",
+      "en": "Heading 2"
+    },
+    "description": {
+      "zh": "把当前段落设为二级标题",
+      "en": "Apply heading 2"
+    },
+    "windows": "Ctrl + Alt + 2",
+    "mac": "⌥ ⌘ 2",
+    "linux": "Ctrl + Alt + 2",
+    "keywords": [
+      "标题",
+      "heading"
+    ],
+    "appId": "yuque",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "er ji biao ti erjibiaoti e j b t ejbt biao ti biaoti b t bt"
+  },
+  {
+    "id": "yuque-find",
+    "name": {
+      "zh": "查找",
+      "en": "Find"
+    },
+    "description": {
+      "zh": "在当前文档中查找",
+      "en": "Find in the document"
+    },
+    "windows": "Ctrl + F",
+    "mac": "⌘ F",
+    "linux": "Ctrl + F",
+    "keywords": [
+      "查找",
+      "find"
+    ],
+    "appId": "yuque",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "cha zhao chazhao c z cz cha zhao chazhao c z cz"
+  },
+  {
+    "id": "yuque-undo",
+    "name": {
+      "zh": "撤销",
+      "en": "Undo"
+    },
+    "description": {
+      "zh": "撤销上一步操作",
+      "en": "Undo the last action"
+    },
+    "windows": "Ctrl + Z",
+    "mac": "⌘ Z",
+    "linux": "Ctrl + Z",
+    "keywords": [
+      "撤销",
+      "undo"
+    ],
+    "appId": "yuque",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "che xiao chexiao c x cx che xiao chexiao c x cx"
+  },
+  {
+    "id": "yuque-redo",
+    "name": {
+      "zh": "重做",
+      "en": "Redo"
+    },
+    "description": {
+      "zh": "重做被撤销的操作",
+      "en": "Redo the last undone action"
+    },
+    "windows": "Ctrl + Y",
+    "mac": "⌘ Y",
+    "linux": "Ctrl + Y",
+    "keywords": [
+      "重做",
+      "redo"
+    ],
+    "appId": "yuque",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "zhong zuo zhongzuo z z zz zhong zuo zhongzuo z z zz"
+  }
+]

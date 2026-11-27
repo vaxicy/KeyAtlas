@@ -139,5 +139,51 @@
       "composer"
     ],
     "pinyin": "ju jiao shu ru kuang jujiaoshurukuang j j s r k jjsrk ju jiao   shu ru kuang jujiao shurukuang j j   s r k jj srk"
+  },
+  {
+    "id": "grok-new-chat",
+    "source": "ai",
+    "name": {
+      "zh": "新建对话",
+      "en": "New chat"
+    },
+    "description": {
+      "zh": "开启一段新对话",
+      "en": "Start a new chat"
+    },
+    "windows": "Ctrl + Shift + O",
+    "mac": "⇧ ⌘ O",
+    "linux": "Ctrl + Shift + O",
+    "keywords": [
+      "新建",
+      "new chat"
+    ],
+    "appId": "grok",
+    "category": "ai",
+    "type": "software",
+    "pinyin": "xin jian dui hua xinjianduihua x j d h xjdh xin jian xinjian x j xj"
+  },
+  {
+    "id": "grok-copy",
+    "source": "ai",
+    "name": {
+      "zh": "复制回答",
+      "en": "Copy answer"
+    },
+    "description": {
+      "zh": "复制当前回答",
+      "en": "Copy the current answer"
+    },
+    "windows": "Ctrl + C",
+    "mac": "⌘ C",
+    "linux": "Ctrl + C",
+    "keywords": [
+      "复制",
+      "copy"
+    ],
+    "appId": "grok",
+    "category": "ai",
+    "type": "software",
+    "pinyin": "fu zhi hui da fuzhihuida f z h d fzhd fu zhi fuzhi f z fz"
   }
 ]

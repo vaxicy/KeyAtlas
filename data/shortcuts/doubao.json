@@ -263,5 +263,51 @@
       "主题"
     ],
     "pinyin": "zhu ti zhuti z t zt zhu ti zhuti z t zt"
+  },
+  {
+    "id": "doubao-stop",
+    "source": "ai",
+    "name": {
+      "zh": "停止生成",
+      "en": "Stop generating"
+    },
+    "description": {
+      "zh": "停止当前回答",
+      "en": "Stop the current response"
+    },
+    "windows": "Esc",
+    "mac": "Esc",
+    "linux": "Esc",
+    "keywords": [
+      "停止",
+      "stop"
+    ],
+    "appId": "doubao",
+    "category": "ai",
+    "type": "software",
+    "pinyin": "ting zhi sheng cheng tingzhishengcheng t z s c tzsc ting zhi tingzhi t z tz"
+  },
+  {
+    "id": "doubao-newline",
+    "source": "ai",
+    "name": {
+      "zh": "输入换行",
+      "en": "New line"
+    },
+    "description": {
+      "zh": "换行但不发送",
+      "en": "Insert a line break without sending"
+    },
+    "windows": "Shift + Enter",
+    "mac": "⇧ Enter",
+    "linux": "Shift + Enter",
+    "keywords": [
+      "换行",
+      "newline"
+    ],
+    "appId": "doubao",
+    "category": "ai",
+    "type": "software",
+    "pinyin": "shu ru huan hang shuruhuanhang s r h h srhh huan hang huanhang h h hh"
   }
 ]

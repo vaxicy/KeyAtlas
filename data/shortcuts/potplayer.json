@@ -1,0 +1,354 @@
+[
+  {
+    "id": "pot-play-pause",
+    "name": {
+      "zh": "播放 / 暂停",
+      "en": "Play or pause"
+    },
+    "description": {
+      "zh": "切换播放与暂停状态",
+      "en": "Toggle playback"
+    },
+    "windows": "Space",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "播放",
+      "pause"
+    ],
+    "appId": "potplayer",
+    "category": "video",
+    "type": "software",
+    "pinyin": "bo fang   /   zan ting bofang / zanting b f   /   z t bf / zt bo fang bofang b f bf"
+  },
+  {
+    "id": "pot-fullscreen",
+    "name": {
+      "zh": "全屏",
+      "en": "Fullscreen"
+    },
+    "description": {
+      "zh": "进入或退出全屏播放",
+      "en": "Enter or exit fullscreen"
+    },
+    "windows": "F / Enter",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "全屏",
+      "fullscreen"
+    ],
+    "appId": "potplayer",
+    "category": "video",
+    "type": "software",
+    "pinyin": "quan ping quanping q p qp quan ping quanping q p qp"
+  },
+  {
+    "id": "pot-seek-back",
+    "name": {
+      "zh": "快退 5 秒",
+      "en": "Seek back 5s"
+    },
+    "description": {
+      "zh": "向后跳转 5 秒",
+      "en": "Jump back 5 seconds"
+    },
+    "windows": "←",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "快退",
+      "seek"
+    ],
+    "appId": "potplayer",
+    "category": "video",
+    "type": "software",
+    "pinyin": "kuai tui   5   miao kuaitui 5 miao k t   5   m kt 5 m kuai tui kuaitui k t kt"
+  },
+  {
+    "id": "pot-seek-forward",
+    "name": {
+      "zh": "快进 5 秒",
+      "en": "Seek forward 5s"
+    },
+    "description": {
+      "zh": "向前跳转 5 秒",
+      "en": "Jump forward 5 seconds"
+    },
+    "windows": "→",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "快进",
+      "seek"
+    ],
+    "appId": "potplayer",
+    "category": "video",
+    "type": "software",
+    "pinyin": "kuai jin   5   miao kuaijin 5 miao k j   5   m kj 5 m kuai jin kuaijin k j kj"
+  },
+  {
+    "id": "pot-seek-back-long",
+    "name": {
+      "zh": "快退 30 秒",
+      "en": "Seek back 30s"
+    },
+    "description": {
+      "zh": "向后跳转 30 秒",
+      "en": "Jump back 30 seconds"
+    },
+    "windows": "Ctrl + ←",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "快退",
+      "seek"
+    ],
+    "appId": "potplayer",
+    "category": "video",
+    "type": "software",
+    "pinyin": "kuai tui   3 0   miao kuaitui 30 miao k t   3 0   m kt 30 m kuai tui kuaitui k t kt"
+  },
+  {
+    "id": "pot-seek-forward-long",
+    "name": {
+      "zh": "快进 30 秒",
+      "en": "Seek forward 30s"
+    },
+    "description": {
+      "zh": "向前跳转 30 秒",
+      "en": "Jump forward 30 seconds"
+    },
+    "windows": "Ctrl + →",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "快进",
+      "seek"
+    ],
+    "appId": "potplayer",
+    "category": "video",
+    "type": "software",
+    "pinyin": "kuai jin   3 0   miao kuaijin 30 miao k j   3 0   m kj 30 m kuai jin kuaijin k j kj"
+  },
+  {
+    "id": "pot-volume-up",
+    "name": {
+      "zh": "音量增大",
+      "en": "Volume up"
+    },
+    "description": {
+      "zh": "提高播放音量",
+      "en": "Increase the volume"
+    },
+    "windows": "↑",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "音量",
+      "volume"
+    ],
+    "appId": "potplayer",
+    "category": "video",
+    "type": "software",
+    "pinyin": "yin liang zeng da yinliangzengda y l z d ylzd yin liang yinliang y l yl"
+  },
+  {
+    "id": "pot-volume-down",
+    "name": {
+      "zh": "音量减小",
+      "en": "Volume down"
+    },
+    "description": {
+      "zh": "降低播放音量",
+      "en": "Decrease the volume"
+    },
+    "windows": "↓",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "音量",
+      "volume"
+    ],
+    "appId": "potplayer",
+    "category": "video",
+    "type": "software",
+    "pinyin": "yin liang jian xiao yinliangjianxiao y l j x yljx yin liang yinliang y l yl"
+  },
+  {
+    "id": "pot-mute",
+    "name": {
+      "zh": "静音",
+      "en": "Mute"
+    },
+    "description": {
+      "zh": "静音或取消静音",
+      "en": "Toggle mute"
+    },
+    "windows": "M",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "静音",
+      "mute"
+    ],
+    "appId": "potplayer",
+    "category": "video",
+    "type": "software",
+    "pinyin": "jing yin jingyin j y jy jing yin jingyin j y jy"
+  },
+  {
+    "id": "pot-speed-up",
+    "name": {
+      "zh": "加速播放",
+      "en": "Speed up"
+    },
+    "description": {
+      "zh": "提高播放速度",
+      "en": "Increase playback speed"
+    },
+    "windows": "X",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "倍速",
+      "speed"
+    ],
+    "appId": "potplayer",
+    "category": "video",
+    "type": "software",
+    "pinyin": "jia su bo fang jiasubofang j s b f jsbf bei su beisu b s bs"
+  },
+  {
+    "id": "pot-speed-down",
+    "name": {
+      "zh": "减速播放",
+      "en": "Slow down"
+    },
+    "description": {
+      "zh": "降低播放速度",
+      "en": "Decrease playback speed"
+    },
+    "windows": "Z",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "倍速",
+      "speed"
+    ],
+    "appId": "potplayer",
+    "category": "video",
+    "type": "software",
+    "pinyin": "jian su bo fang jiansubofang j s b f jsbf bei su beisu b s bs"
+  },
+  {
+    "id": "pot-speed-reset",
+    "name": {
+      "zh": "恢复正常速度",
+      "en": "Normal speed"
+    },
+    "description": {
+      "zh": "把播放速度恢复为 1x",
+      "en": "Reset playback speed to 1x"
+    },
+    "windows": "C",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "倍速",
+      "speed"
+    ],
+    "appId": "potplayer",
+    "category": "video",
+    "type": "software",
+    "pinyin": "hui fu zheng chang su du huifuzhengchangsudu h f z c s d hfzcsd bei su beisu b s bs"
+  },
+  {
+    "id": "pot-next-file",
+    "name": {
+      "zh": "下一个文件",
+      "en": "Next file"
+    },
+    "description": {
+      "zh": "播放列表中的下一个文件",
+      "en": "Play the next file in the playlist"
+    },
+    "windows": "Page Down",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "下一个",
+      "next"
+    ],
+    "appId": "potplayer",
+    "category": "video",
+    "type": "software",
+    "pinyin": "xia yi ge wen jian xiayigewenjian x y g w j xygwj xia yi ge xiayige x y g xyg"
+  },
+  {
+    "id": "pot-prev-file",
+    "name": {
+      "zh": "上一个文件",
+      "en": "Previous file"
+    },
+    "description": {
+      "zh": "播放列表中的上一个文件",
+      "en": "Play the previous file"
+    },
+    "windows": "Page Up",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "上一个",
+      "previous"
+    ],
+    "appId": "potplayer",
+    "category": "video",
+    "type": "software",
+    "pinyin": "shang yi ge wen jian shangyigewenjian s y g w j sygwj shang yi ge shangyige s y g syg"
+  },
+  {
+    "id": "pot-frame-step",
+    "name": {
+      "zh": "逐帧播放",
+      "en": "Frame step"
+    },
+    "description": {
+      "zh": "暂停后逐帧前进",
+      "en": "Step one frame forward"
+    },
+    "windows": "D",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "逐帧",
+      "frame"
+    ],
+    "appId": "potplayer",
+    "category": "video",
+    "type": "software",
+    "pinyin": "zhu zhen bo fang zhuzhenbofang z z b f zzbf zhu zhen zhuzhen z z zz"
+  },
+  {
+    "id": "pot-screenshot",
+    "name": {
+      "zh": "截图",
+      "en": "Screenshot"
+    },
+    "description": {
+      "zh": "保存当前画面",
+      "en": "Save the current frame"
+    },
+    "windows": "Ctrl + E",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "截图",
+      "screenshot"
+    ],
+    "appId": "potplayer",
+    "category": "video",
+    "type": "software",
+    "pinyin": "jie tu jietu j t jt jie tu jietu j t jt"
+  }
+]

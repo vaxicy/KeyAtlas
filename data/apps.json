@@ -473,7 +473,7 @@
     "icon": "🤖",
     "type": "software",
     "file": "chatgpt.json",
-    "source": "official"
+    "source": "ai"
   },
   {
     "id": "outlook",
@@ -1997,7 +1997,7 @@
     "icon": "🧠",
     "type": "software",
     "file": "claude.json",
-    "source": "community"
+    "source": "ai"
   },
   {
     "id": "geminicli",
@@ -2045,7 +2045,7 @@
     "icon": "📌",
     "type": "software",
     "file": "trello.json",
-    "source": "official"
+    "source": "ai"
   },
   {
     "id": "maya",
@@ -2081,7 +2081,7 @@
     "icon": "🤖",
     "type": "software",
     "file": "codex.json",
-    "source": "community"
+    "source": "ai"
   },
   {
     "id": "substance",
@@ -2129,7 +2129,7 @@
     "icon": "🐋",
     "type": "software",
     "file": "deepseek.json",
-    "source": "community"
+    "source": "ai"
   },
   {
     "id": "claude-code",
@@ -2141,7 +2141,7 @@
     "icon": "⚡",
     "type": "software",
     "file": "claude-code.json",
-    "source": "official"
+    "source": "ai"
   },
   {
     "id": "gemini",
@@ -2153,7 +2153,7 @@
     "icon": "🔮",
     "type": "software",
     "file": "gemini.json",
-    "source": "community"
+    "source": "ai"
   },
   {
     "id": "grok",
@@ -2165,7 +2165,7 @@
     "icon": "🐦",
     "type": "software",
     "file": "grok.json",
-    "source": "community"
+    "source": "ai"
   },
   {
     "id": "perplexity",
@@ -2177,7 +2177,7 @@
     "icon": "🔎",
     "type": "software",
     "file": "perplexity.json",
-    "source": "community"
+    "source": "ai"
   },
   {
     "id": "1password",
@@ -2612,7 +2612,7 @@
     "icon": "💬",
     "type": "software",
     "file": "poe.json",
-    "source": "community",
+    "source": "ai",
     "popular": true
   },
   {
@@ -2625,7 +2625,7 @@
     "icon": "🌟",
     "type": "software",
     "file": "qwen.json",
-    "source": "community",
+    "source": "ai",
     "popular": true,
     "sortKey": "Tongyi"
   },
@@ -2639,7 +2639,7 @@
     "icon": "🌀",
     "type": "software",
     "file": "kimi.json",
-    "source": "community",
+    "source": "ai",
     "popular": true
   },
   {
@@ -2652,7 +2652,7 @@
     "icon": "🌱",
     "type": "software",
     "file": "doubao.json",
-    "source": "community",
+    "source": "ai",
     "popular": true,
     "sortKey": "Doubao"
   },
@@ -2666,7 +2666,7 @@
     "icon": "🌬️",
     "type": "software",
     "file": "mistral.json",
-    "source": "community",
+    "source": "ai",
     "popular": false
   },
   {
@@ -2679,7 +2679,7 @@
     "icon": "🤗",
     "type": "software",
     "file": "huggingchat.json",
-    "source": "community",
+    "source": "ai",
     "popular": false
   },
   {
@@ -2903,5 +2903,104 @@
     "type": "software",
     "file": "mysqlworkbench.json",
     "source": "official"
+  },
+  {
+    "id": "potplayer",
+    "name": {
+      "zh": "PotPlayer",
+      "en": "PotPlayer"
+    },
+    "category": "video",
+    "icon": "▶️",
+    "type": "software",
+    "popular": true,
+    "file": "potplayer.json",
+    "source": "ai"
+  },
+  {
+    "id": "yuque",
+    "name": {
+      "zh": "语雀",
+      "en": "Yuque"
+    },
+    "category": "productivity",
+    "icon": "📚",
+    "type": "software",
+    "sortKey": "Yaque",
+    "file": "yuque.json",
+    "source": "ai"
+  },
+  {
+    "id": "processon",
+    "name": {
+      "zh": "ProcessOn",
+      "en": "ProcessOn"
+    },
+    "category": "productivity",
+    "icon": "🧩",
+    "type": "software",
+    "file": "processon.json",
+    "source": "ai"
+  },
+  {
+    "id": "lanhu",
+    "name": {
+      "zh": "蓝湖",
+      "en": "Lanhu"
+    },
+    "category": "design",
+    "icon": "🔷",
+    "type": "software",
+    "sortKey": "Lanhu",
+    "file": "lanhu.json",
+    "source": "ai"
+  },
+  {
+    "id": "navicat",
+    "name": {
+      "zh": "Navicat",
+      "en": "Navicat"
+    },
+    "category": "development",
+    "icon": "🗄️",
+    "type": "software",
+    "file": "navicat.json",
+    "source": "ai"
+  },
+  {
+    "id": "gitlab",
+    "name": {
+      "zh": "GitLab",
+      "en": "GitLab"
+    },
+    "category": "development",
+    "icon": "🦊",
+    "type": "software",
+    "file": "gitlab.json",
+    "source": "ai"
+  },
+  {
+    "id": "redis",
+    "name": {
+      "zh": "Redis CLI",
+      "en": "Redis CLI"
+    },
+    "category": "development",
+    "icon": "🧱",
+    "type": "software",
+    "file": "redis.json",
+    "source": "ai"
+  },
+  {
+    "id": "alacritty",
+    "name": {
+      "zh": "Alacritty",
+      "en": "Alacritty"
+    },
+    "category": "development",
+    "icon": "⬛",
+    "type": "software",
+    "file": "alacritty.json",
+    "source": "ai"
   }
 ]

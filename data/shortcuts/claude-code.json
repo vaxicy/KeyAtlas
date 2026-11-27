@@ -238,5 +238,97 @@
       "shortcuts"
     ],
     "pinyin": "xian shi kuai jie jian xianshikuaijiejian x s k j j xskjj bang zhu   kuai jie jian bangzhu kuaijiejian b z   k j j bz kjj"
+  },
+  {
+    "id": "claude-code-compact",
+    "source": "ai",
+    "name": {
+      "zh": "压缩上下文",
+      "en": "Compact context"
+    },
+    "description": {
+      "zh": "压缩当前对话以节省上下文",
+      "en": "Compact the conversation to save context"
+    },
+    "windows": "/compact",
+    "mac": "/compact",
+    "linux": "/compact",
+    "keywords": [
+      "压缩",
+      "compact"
+    ],
+    "appId": "claude-code",
+    "category": "ai",
+    "type": "software",
+    "pinyin": "ya suo shang xia wen yasuoshangxiawen y s s x w yssxw ya suo yasuo y s ys"
+  },
+  {
+    "id": "claude-code-clear",
+    "source": "ai",
+    "name": {
+      "zh": "清空会话",
+      "en": "Clear conversation"
+    },
+    "description": {
+      "zh": "清除当前上下文重新开始",
+      "en": "Clear the current context"
+    },
+    "windows": "/clear",
+    "mac": "/clear",
+    "linux": "/clear",
+    "keywords": [
+      "清空",
+      "clear"
+    ],
+    "appId": "claude-code",
+    "category": "ai",
+    "type": "software",
+    "pinyin": "qing kong hui hua qingkonghuihua q k h h qkhh qing kong qingkong q k qk"
+  },
+  {
+    "id": "claude-code-undo",
+    "source": "ai",
+    "name": {
+      "zh": "撤销上一步",
+      "en": "Undo last step"
+    },
+    "description": {
+      "zh": "回滚最近一次修改",
+      "en": "Roll back the last change"
+    },
+    "windows": "/undo",
+    "mac": "/undo",
+    "linux": "/undo",
+    "keywords": [
+      "撤销",
+      "undo"
+    ],
+    "appId": "claude-code",
+    "category": "ai",
+    "type": "software",
+    "pinyin": "che xiao shang yi bu chexiaoshangyibu c x s y b cxsyb che xiao chexiao c x cx"
+  },
+  {
+    "id": "claude-code-multiline",
+    "source": "ai",
+    "name": {
+      "zh": "多行输入",
+      "en": "Multiline input"
+    },
+    "description": {
+      "zh": "在提示词中换行",
+      "en": "Insert a newline in the prompt"
+    },
+    "windows": "Shift + Enter",
+    "mac": "⇧ Enter",
+    "linux": "Shift + Enter",
+    "keywords": [
+      "换行",
+      "multiline"
+    ],
+    "appId": "claude-code",
+    "category": "ai",
+    "type": "software",
+    "pinyin": "duo hang shu ru duohangshuru d h s r dhsr huan hang huanhang h h hh"
   }
 ]

@@ -162,5 +162,74 @@
       "退出程序"
     ],
     "pinyin": "tui chu tuichu t c tc tui chu   tui chu cheng xu tuichu tuichuchengxu t c   t c c x tc tccx"
+  },
+  {
+    "id": "codex-send",
+    "source": "ai",
+    "name": {
+      "zh": "提交任务",
+      "en": "Submit task"
+    },
+    "description": {
+      "zh": "提交当前任务描述",
+      "en": "Submit the current task prompt"
+    },
+    "windows": "Enter",
+    "mac": "Enter",
+    "linux": "Enter",
+    "keywords": [
+      "提交",
+      "submit"
+    ],
+    "appId": "codex",
+    "category": "ai",
+    "type": "software",
+    "pinyin": "ti jiao ren wu tijiaorenwu t j r w tjrw ti jiao tijiao t j tj"
+  },
+  {
+    "id": "codex-newline",
+    "source": "ai",
+    "name": {
+      "zh": "输入换行",
+      "en": "New line"
+    },
+    "description": {
+      "zh": "换行但不提交",
+      "en": "Insert a line break without submitting"
+    },
+    "windows": "Shift + Enter",
+    "mac": "⇧ Enter",
+    "linux": "Shift + Enter",
+    "keywords": [
+      "换行",
+      "newline"
+    ],
+    "appId": "codex",
+    "category": "ai",
+    "type": "software",
+    "pinyin": "shu ru huan hang shuruhuanhang s r h h srhh huan hang huanhang h h hh"
+  },
+  {
+    "id": "codex-new-task",
+    "source": "ai",
+    "name": {
+      "zh": "新建任务",
+      "en": "New task"
+    },
+    "description": {
+      "zh": "开始一个新的编码任务",
+      "en": "Start a new coding task"
+    },
+    "windows": "Ctrl + Shift + O",
+    "mac": "⇧ ⌘ O",
+    "linux": "Ctrl + Shift + O",
+    "keywords": [
+      "新建",
+      "new task"
+    ],
+    "appId": "codex",
+    "category": "ai",
+    "type": "software",
+    "pinyin": "xin jian ren wu xinjianrenwu x j r w xjrw xin jian xinjian x j xj"
   }
 ]

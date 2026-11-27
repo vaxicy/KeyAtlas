@@ -381,5 +381,28 @@
       "帮助"
     ],
     "pinyin": "cha kan kuai jie jian chakankuaijiejian c k k j j ckkjj kuai jie jian   cha kan   bang zhu kuaijiejian chakan bangzhu k j j   c k   b z kjj ck bz"
+  },
+  {
+    "id": "claude-find",
+    "source": "ai",
+    "name": {
+      "zh": "页内查找",
+      "en": "Find in page"
+    },
+    "description": {
+      "zh": "在当前对话中查找文字",
+      "en": "Find text in the conversation"
+    },
+    "windows": "Ctrl + F",
+    "mac": "⌘ F",
+    "linux": "Ctrl + F",
+    "keywords": [
+      "查找",
+      "find"
+    ],
+    "appId": "claude",
+    "category": "ai",
+    "type": "software",
+    "pinyin": "ye nei cha zhao yeneichazhao y n c z yncz cha zhao chazhao c z cz"
   }
 ]

@@ -111,6 +111,11 @@
 - 网页端隐私政策：`web/public/privacy-policy.html`，线上 `https://keyatlas.pages.dev/privacy-policy`（Pages 会 308 掉 `.html`，链接一律写无后缀）；全站页脚有入口（i18n `footerPrivacy`）。
 - `gen-sitemap.ts` 在 vite build 之后才执行，必须同时写 `public/` 与 `dist/`，否则 dist 的 sitemap 落后一次构建。
 
+### 网页端「更新于」日期（2026-11-28 用户明确要求）
+- **每次更新数据/发布，首页的「更新于 YYYY-MM-DD」必须同步更新**，不能停留在旧日期。
+- 已改为自动：`web/vite.config.ts` 用 `define.__DATA_UPDATED__` 注入本地构建日期，`web/src/data.ts` 直接读取该常量。
+- **禁止改回硬编码日期**；若线上日期没变，说明部署的不是新构建或构建日期未刷新。
+
 ### 自动部署规则
 - **每次代码改动后必须自动 deploy 到 Cloudflare Pages**，否则用户在网页端看不到最新改动。
 - **生产域名是 `keyatlas.pages.dev`**，部署命令必须带 `--branch=main`：

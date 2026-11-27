@@ -1,10 +1,11 @@
 {
   "name": "keyatlas",
-  "version": "1.1.5",
+  "version": "1.1.6",
   "private": true,
   "description": "KeyAtlas – offline keyboard shortcut search engine (Chrome extension).",
   "scripts": {
     "gen:pinyin": "node scripts/gen-pinyin.js",
+    "gen:search": "node scripts/gen-search-json.js",
     "validate:data": "node scripts/validate-data.js",
     "gen:icons": "node scripts/gen-icons.js"
   },

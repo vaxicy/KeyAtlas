@@ -1,0 +1,310 @@
+[
+  {
+    "id": "kitty-new-tab",
+    "name": {
+      "zh": "新建标签页",
+      "en": "New tab"
+    },
+    "description": {
+      "zh": "在当前窗口新建标签页",
+      "en": "Open a new tab"
+    },
+    "windows": "Ctrl + Shift + T",
+    "mac": "⌃ ⇧ T",
+    "linux": "Ctrl + Shift + T",
+    "keywords": [
+      "标签",
+      "tab"
+    ],
+    "appId": "kitty",
+    "category": "development",
+    "type": "software",
+    "pinyin": "xin jian biao qian ye xinjianbiaoqianye x j b q y xjbqy biao qian biaoqian b q bq"
+  },
+  {
+    "id": "kitty-close-tab",
+    "name": {
+      "zh": "关闭标签页",
+      "en": "Close tab"
+    },
+    "description": {
+      "zh": "关闭当前标签页",
+      "en": "Close the current tab"
+    },
+    "windows": "Ctrl + Shift + W",
+    "mac": "⌃ ⇧ W",
+    "linux": "Ctrl + Shift + W",
+    "keywords": [
+      "关闭",
+      "close"
+    ],
+    "appId": "kitty",
+    "category": "development",
+    "type": "software",
+    "pinyin": "guan bi biao qian ye guanbibiaoqianye g b b q y gbbqy guan bi guanbi g b gb"
+  },
+  {
+    "id": "kitty-quit",
+    "name": {
+      "zh": "退出",
+      "en": "Quit"
+    },
+    "description": {
+      "zh": "退出 kitty",
+      "en": "Quit kitty"
+    },
+    "windows": "Ctrl + Shift + Q",
+    "mac": "⌃ ⇧ Q",
+    "linux": "Ctrl + Shift + Q",
+    "keywords": [
+      "退出",
+      "quit"
+    ],
+    "appId": "kitty",
+    "category": "development",
+    "type": "software",
+    "pinyin": "tui chu tuichu t c tc tui chu tuichu t c tc"
+  },
+  {
+    "id": "kitty-new-window",
+    "name": {
+      "zh": "新建窗口",
+      "en": "New window"
+    },
+    "description": {
+      "zh": "打开一个新的 kitty 窗口",
+      "en": "Open a new kitty window"
+    },
+    "windows": "Ctrl + Shift + Enter",
+    "mac": "⌃ ⇧ Enter",
+    "linux": "Ctrl + Shift + Enter",
+    "keywords": [
+      "窗口",
+      "window"
+    ],
+    "appId": "kitty",
+    "category": "development",
+    "type": "software",
+    "pinyin": "xin jian chuang kou xinjianchuangkou x j c k xjck chuang kou chuangkou c k ck"
+  },
+  {
+    "id": "kitty-next-tab",
+    "name": {
+      "zh": "下一个标签页",
+      "en": "Next tab"
+    },
+    "description": {
+      "zh": "切换到下一个标签页",
+      "en": "Switch to the next tab"
+    },
+    "windows": "Ctrl + Shift + ]",
+    "mac": "⌃ ⇧ ]",
+    "linux": "Ctrl + Shift + ]",
+    "keywords": [
+      "切换",
+      "next"
+    ],
+    "appId": "kitty",
+    "category": "development",
+    "type": "software",
+    "pinyin": "xia yi ge biao qian ye xiayigebiaoqianye x y g b q y xygbqy qie huan qiehuan q h qh"
+  },
+  {
+    "id": "kitty-prev-tab",
+    "name": {
+      "zh": "上一个标签页",
+      "en": "Previous tab"
+    },
+    "description": {
+      "zh": "切换到上一个标签页",
+      "en": "Switch to the previous tab"
+    },
+    "windows": "Ctrl + Shift + [",
+    "mac": "⌃ ⇧ [",
+    "linux": "Ctrl + Shift + [",
+    "keywords": [
+      "切换",
+      "previous"
+    ],
+    "appId": "kitty",
+    "category": "development",
+    "type": "software",
+    "pinyin": "shang yi ge biao qian ye shangyigebiaoqianye s y g b q y sygbqy qie huan qiehuan q h qh"
+  },
+  {
+    "id": "kitty-move-tab-right",
+    "name": {
+      "zh": "标签右移",
+      "en": "Move tab right"
+    },
+    "description": {
+      "zh": "把当前标签页向右移动",
+      "en": "Move the current tab to the right"
+    },
+    "windows": "Ctrl + Shift + →",
+    "mac": "⌃ ⇧ →",
+    "linux": "Ctrl + Shift + →",
+    "keywords": [
+      "标签",
+      "move"
+    ],
+    "appId": "kitty",
+    "category": "development",
+    "type": "software",
+    "pinyin": "biao qian you yi biaoqianyouyi b q y y bqyy biao qian biaoqian b q bq"
+  },
+  {
+    "id": "kitty-move-tab-left",
+    "name": {
+      "zh": "标签左移",
+      "en": "Move tab left"
+    },
+    "description": {
+      "zh": "把当前标签页向左移动",
+      "en": "Move the current tab to the left"
+    },
+    "windows": "Ctrl + Shift + ←",
+    "mac": "⌃ ⇧ ←",
+    "linux": "Ctrl + Shift + ←",
+    "keywords": [
+      "标签",
+      "move"
+    ],
+    "appId": "kitty",
+    "category": "development",
+    "type": "software",
+    "pinyin": "biao qian zuo yi biaoqianzuoyi b q z y bqzy biao qian biaoqian b q bq"
+  },
+  {
+    "id": "kitty-font-increase",
+    "name": {
+      "zh": "放大字体",
+      "en": "Increase font size"
+    },
+    "description": {
+      "zh": "增大终端字号",
+      "en": "Increase the terminal font size"
+    },
+    "windows": "Ctrl + Shift + =",
+    "mac": "⌃ ⇧ =",
+    "linux": "Ctrl + Shift + =",
+    "keywords": [
+      "字体",
+      "font"
+    ],
+    "appId": "kitty",
+    "category": "development",
+    "type": "software",
+    "pinyin": "fang da zi ti fangdaziti f d z t fdzt zi ti ziti z t zt"
+  },
+  {
+    "id": "kitty-font-decrease",
+    "name": {
+      "zh": "缩小字体",
+      "en": "Decrease font size"
+    },
+    "description": {
+      "zh": "减小终端字号",
+      "en": "Decrease the terminal font size"
+    },
+    "windows": "Ctrl + Shift + -",
+    "mac": "⌃ ⇧ -",
+    "linux": "Ctrl + Shift + -",
+    "keywords": [
+      "字体",
+      "font"
+    ],
+    "appId": "kitty",
+    "category": "development",
+    "type": "software",
+    "pinyin": "suo xiao zi ti suoxiaoziti s x z t sxzt zi ti ziti z t zt"
+  },
+  {
+    "id": "kitty-font-reset",
+    "name": {
+      "zh": "重置字体大小",
+      "en": "Reset font size"
+    },
+    "description": {
+      "zh": "把字号恢复为默认值",
+      "en": "Reset the font size to default"
+    },
+    "windows": "Ctrl + Shift + Backspace",
+    "mac": "⌃ ⇧ Backspace",
+    "linux": "Ctrl + Shift + Backspace",
+    "keywords": [
+      "字体",
+      "reset"
+    ],
+    "appId": "kitty",
+    "category": "development",
+    "type": "software",
+    "pinyin": "zhong zhi zi ti da xiao zhongzhizitidaxiao z z z t d x zzztdx zi ti ziti z t zt"
+  },
+  {
+    "id": "kitty-copy",
+    "name": {
+      "zh": "复制",
+      "en": "Copy"
+    },
+    "description": {
+      "zh": "复制选中文本",
+      "en": "Copy the selection"
+    },
+    "windows": "Ctrl + Shift + C",
+    "mac": "⌃ ⇧ C",
+    "linux": "Ctrl + Shift + C",
+    "keywords": [
+      "复制",
+      "copy"
+    ],
+    "appId": "kitty",
+    "category": "development",
+    "type": "software",
+    "pinyin": "fu zhi fuzhi f z fz fu zhi fuzhi f z fz"
+  },
+  {
+    "id": "kitty-paste",
+    "name": {
+      "zh": "粘贴",
+      "en": "Paste"
+    },
+    "description": {
+      "zh": "粘贴剪贴板内容",
+      "en": "Paste from the clipboard"
+    },
+    "windows": "Ctrl + Shift + V",
+    "mac": "⌃ ⇧ V",
+    "linux": "Ctrl + Shift + V",
+    "keywords": [
+      "粘贴",
+      "paste"
+    ],
+    "appId": "kitty",
+    "category": "development",
+    "type": "software",
+    "pinyin": "nian tie niantie n t nt nian tie niantie n t nt"
+  },
+  {
+    "id": "kitty-scrollback",
+    "name": {
+      "zh": "浏览历史输出",
+      "en": "Scrollback"
+    },
+    "description": {
+      "zh": "进入历史缓冲区浏览模式",
+      "en": "Enter scrollback pager"
+    },
+    "windows": "Ctrl + Shift + H",
+    "mac": "⌃ ⇧ H",
+    "linux": "Ctrl + Shift + H",
+    "keywords": [
+      "历史",
+      "scrollback"
+    ],
+    "appId": "kitty",
+    "category": "development",
+    "type": "software",
+    "pinyin": "liu lan li shi shu chu liulanlishishuchu l l l s s c lllssc li shi lishi l s ls"
+  }
+]

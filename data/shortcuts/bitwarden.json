@@ -302,5 +302,336 @@
       "密码"
     ],
     "pinyin": "sheng cheng bing fu zhi mi ma shengchengbingfuzhimima s c b f z m m scbfzmm sheng cheng   mi ma shengcheng mima s c   m m sc mm"
+  },
+  {
+    "id": "bw-find-current",
+    "name": {
+      "zh": "在当前列表中查找",
+      "en": "Find in current list"
+    },
+    "description": {
+      "zh": "在当前列表内过滤项目",
+      "en": "Filter items in the current list"
+    },
+    "windows": "Ctrl + Alt + F",
+    "mac": "⌥ ⌘ F",
+    "linux": "—",
+    "keywords": [
+      "查找",
+      "find"
+    ],
+    "appId": "bitwarden",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "zai dang qian lie biao zhong cha zhao zaidangqianliebiaozhongchazhao z d q l b z c z zdqlbzcz cha zhao chazhao c z cz"
+  },
+  {
+    "id": "bw-clear-search",
+    "name": {
+      "zh": "清空搜索框",
+      "en": "Clear search"
+    },
+    "description": {
+      "zh": "清除搜索内容",
+      "en": "Clear the search field"
+    },
+    "windows": "Esc",
+    "mac": "Esc",
+    "linux": "—",
+    "keywords": [
+      "清空",
+      "clear"
+    ],
+    "appId": "bitwarden",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "qing kong sou suo kuang qingkongsousuokuang q k s s k qkssk qing kong qingkong q k qk"
+  },
+  {
+    "id": "bw-undo",
+    "name": {
+      "zh": "撤销编辑",
+      "en": "Undo"
+    },
+    "description": {
+      "zh": "撤销上一次编辑操作",
+      "en": "Undo the last edit action"
+    },
+    "windows": "Ctrl + Z",
+    "mac": "⌘ Z",
+    "linux": "—",
+    "keywords": [
+      "撤销",
+      "undo"
+    ],
+    "appId": "bitwarden",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "che xiao bian ji chexiaobianji c x b j cxbj che xiao chexiao c x cx"
+  },
+  {
+    "id": "bw-redo",
+    "name": {
+      "zh": "重做编辑",
+      "en": "Redo"
+    },
+    "description": {
+      "zh": "重做被撤销的操作",
+      "en": "Redo the last undone action"
+    },
+    "windows": "Ctrl + Y",
+    "mac": "⌘ Y",
+    "linux": "—",
+    "keywords": [
+      "重做",
+      "redo"
+    ],
+    "appId": "bitwarden",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "zhong zuo bian ji zhongzuobianji z z b j zzbj zhong zuo zhongzuo z z zz"
+  },
+  {
+    "id": "bw-select-all",
+    "name": {
+      "zh": "全选",
+      "en": "Select all"
+    },
+    "description": {
+      "zh": "选中当前字段全部文本",
+      "en": "Select all text in the active field"
+    },
+    "windows": "Ctrl + A",
+    "mac": "⌘ A",
+    "linux": "—",
+    "keywords": [
+      "全选",
+      "select all"
+    ],
+    "appId": "bitwarden",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "quan xuan quanxuan q x qx quan xuan quanxuan q x qx"
+  },
+  {
+    "id": "bw-cut",
+    "name": {
+      "zh": "剪切",
+      "en": "Cut"
+    },
+    "description": {
+      "zh": "剪切所选文本",
+      "en": "Cut the selected text"
+    },
+    "windows": "Ctrl + X",
+    "mac": "⌘ X",
+    "linux": "—",
+    "keywords": [
+      "剪切",
+      "cut"
+    ],
+    "appId": "bitwarden",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "jian qie jianqie j q jq jian qie jianqie j q jq"
+  },
+  {
+    "id": "bw-paste",
+    "name": {
+      "zh": "粘贴",
+      "en": "Paste"
+    },
+    "description": {
+      "zh": "粘贴剪贴板内容",
+      "en": "Paste clipboard contents"
+    },
+    "windows": "Ctrl + V",
+    "mac": "⌘ V",
+    "linux": "—",
+    "keywords": [
+      "粘贴",
+      "paste"
+    ],
+    "appId": "bitwarden",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "nian tie niantie n t nt nian tie niantie n t nt"
+  },
+  {
+    "id": "bw-zoom-in",
+    "name": {
+      "zh": "放大",
+      "en": "Zoom in"
+    },
+    "description": {
+      "zh": "放大桌面端界面",
+      "en": "Zoom in the desktop app"
+    },
+    "windows": "Ctrl + =",
+    "mac": "⌘ =",
+    "linux": "—",
+    "keywords": [
+      "放大",
+      "zoom"
+    ],
+    "appId": "bitwarden",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "fang da fangda f d fd fang da fangda f d fd"
+  },
+  {
+    "id": "bw-zoom-out",
+    "name": {
+      "zh": "缩小",
+      "en": "Zoom out"
+    },
+    "description": {
+      "zh": "缩小桌面端界面",
+      "en": "Zoom out the desktop app"
+    },
+    "windows": "Ctrl + -",
+    "mac": "⌘ -",
+    "linux": "—",
+    "keywords": [
+      "缩小",
+      "zoom"
+    ],
+    "appId": "bitwarden",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "suo xiao suoxiao s x sx suo xiao suoxiao s x sx"
+  },
+  {
+    "id": "bw-zoom-reset",
+    "name": {
+      "zh": "重置缩放",
+      "en": "Reset zoom"
+    },
+    "description": {
+      "zh": "恢复默认缩放比例",
+      "en": "Reset zoom to the default level"
+    },
+    "windows": "Ctrl + 0",
+    "mac": "⌘ 0",
+    "linux": "—",
+    "keywords": [
+      "缩放",
+      "reset"
+    ],
+    "appId": "bitwarden",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "zhong zhi suo fang zhongzhisuofang z z s f zzsf suo fang suofang s f sf"
+  },
+  {
+    "id": "bw-fullscreen",
+    "name": {
+      "zh": "全屏",
+      "en": "Full screen"
+    },
+    "description": {
+      "zh": "切换全屏模式",
+      "en": "Toggle full-screen mode"
+    },
+    "windows": "F11",
+    "mac": "Fn + F",
+    "linux": "—",
+    "keywords": [
+      "全屏",
+      "fullscreen"
+    ],
+    "appId": "bitwarden",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "quan ping quanping q p qp quan ping quanping q p qp"
+  },
+  {
+    "id": "bw-minimize",
+    "name": {
+      "zh": "最小化窗口",
+      "en": "Minimize window"
+    },
+    "description": {
+      "zh": "最小化桌面端窗口",
+      "en": "Minimize the desktop app window"
+    },
+    "windows": "Ctrl + M",
+    "mac": "⌘ M",
+    "linux": "—",
+    "keywords": [
+      "最小化",
+      "minimize"
+    ],
+    "appId": "bitwarden",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "zui xiao hua chuang kou zuixiaohuachuangkou z x h c k zxhck zui xiao hua zuixiaohua z x h zxh"
+  },
+  {
+    "id": "bw-hide-tray",
+    "name": {
+      "zh": "隐藏到托盘",
+      "en": "Hide to tray"
+    },
+    "description": {
+      "zh": "把应用隐藏到系统托盘",
+      "en": "Hide the desktop app in the tray"
+    },
+    "windows": "Ctrl + Shift + M",
+    "mac": "⇧ ⌘ M",
+    "linux": "—",
+    "keywords": [
+      "托盘",
+      "tray",
+      "隐藏"
+    ],
+    "appId": "bitwarden",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "yin cang dao tuo pan yincangdaotuopan y c d t p ycdtp tuo pan   yin cang tuopan yincang t p   y c tp yc"
+  },
+  {
+    "id": "bw-always-on-top",
+    "name": {
+      "zh": "窗口置顶",
+      "en": "Always on top"
+    },
+    "description": {
+      "zh": "让窗口保持置顶（再按一次取消）",
+      "en": "Keep the window on top (press again to undo)"
+    },
+    "windows": "Ctrl + Shift + T",
+    "mac": "⇧ ⌘ T",
+    "linux": "—",
+    "keywords": [
+      "置顶",
+      "top"
+    ],
+    "appId": "bitwarden",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "chuang kou zhi ding chuangkouzhiding c k z d ckzd zhi ding zhiding z d zd"
+  },
+  {
+    "id": "bw-close-window",
+    "name": {
+      "zh": "关闭窗口",
+      "en": "Close window"
+    },
+    "description": {
+      "zh": "关闭当前桌面端窗口",
+      "en": "Close the current desktop app window"
+    },
+    "windows": "Ctrl + W",
+    "mac": "⌘ W",
+    "linux": "—",
+    "keywords": [
+      "关闭",
+      "close"
+    ],
+    "appId": "bitwarden",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "guan bi chuang kou guanbichuangkou g b c k gbck guan bi guanbi g b gb"
   }
 ]

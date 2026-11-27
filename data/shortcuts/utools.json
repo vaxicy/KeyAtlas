@@ -1,0 +1,92 @@
+[
+  {
+    "id": "utools-toggle",
+    "name": {
+      "zh": "全局唤出",
+      "en": "Toggle uTools"
+    },
+    "description": {
+      "zh": "在任意界面唤出或隐藏 uTools 搜索框",
+      "en": "Show or hide the uTools search box anywhere"
+    },
+    "windows": "Alt + Space",
+    "mac": "⌥ Space",
+    "linux": "Alt + Space",
+    "keywords": [
+      "唤出",
+      "全局",
+      "toggle"
+    ],
+    "appId": "utools",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "quan ju huan chu quanjuhuanchu q j h c qjhc huan chu   quan ju huanchu quanju h c   q j hc qj"
+  },
+  {
+    "id": "utools-search",
+    "name": {
+      "zh": "搜索功能指令",
+      "en": "Search commands"
+    },
+    "description": {
+      "zh": "唤出后直接输入关键词搜索插件指令",
+      "en": "Type keywords to search plugin commands"
+    },
+    "windows": "Alt + Space 后输入",
+    "mac": "⌥ Space 后输入",
+    "linux": "Alt + Space 后输入",
+    "keywords": [
+      "搜索",
+      "search",
+      "插件"
+    ],
+    "appId": "utools",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "sou suo gong neng zhi ling sousuogongnengzhiling s s g n z l ssgnzl sou suo   cha jian sousuo chajian s s   c j ss cj"
+  },
+  {
+    "id": "utools-enter",
+    "name": {
+      "zh": "运行选中指令",
+      "en": "Run selected command"
+    },
+    "description": {
+      "zh": "执行当前选中的插件或功能",
+      "en": "Run the highlighted plugin or action"
+    },
+    "windows": "Enter",
+    "mac": "Enter",
+    "linux": "Enter",
+    "keywords": [
+      "运行",
+      "enter"
+    ],
+    "appId": "utools",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "yun xing xuan zhong zhi ling yunxingxuanzhongzhiling y x x z z l yxxzzl yun xing yunxing y x yx"
+  },
+  {
+    "id": "utools-escape",
+    "name": {
+      "zh": "隐藏面板",
+      "en": "Hide panel"
+    },
+    "description": {
+      "zh": "关闭并隐藏 uTools 面板",
+      "en": "Close and hide the uTools panel"
+    },
+    "windows": "Esc",
+    "mac": "Esc",
+    "linux": "Esc",
+    "keywords": [
+      "隐藏",
+      "escape"
+    ],
+    "appId": "utools",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "yin cang mian ban yincangmianban y c m b ycmb yin cang yincang y c yc"
+  }
+]

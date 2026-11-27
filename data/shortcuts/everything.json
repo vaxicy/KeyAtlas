@@ -1,0 +1,761 @@
+[
+  {
+    "id": "ev-search-focus",
+    "name": {
+      "zh": "聚焦搜索框",
+      "en": "Focus search box"
+    },
+    "description": {
+      "zh": "把光标放到搜索框",
+      "en": "Move focus to the search box"
+    },
+    "windows": "F3 / Ctrl + F / Alt + D",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "搜索",
+      "search",
+      "focus"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "ju jiao sou suo kuang jujiaosousuokuang j j s s k jjssk sou suo sousuo s s ss"
+  },
+  {
+    "id": "ev-search-complete",
+    "name": {
+      "zh": "补全搜索词",
+      "en": "Complete search"
+    },
+    "description": {
+      "zh": "用搜索历史补全当前关键词",
+      "en": "Complete the search from history"
+    },
+    "windows": "Ctrl + Space",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "补全",
+      "history",
+      "历史"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "bu quan sou suo ci buquansousuoci b q s s c bqssc bu quan   li shi buquan lishi b q   l s bq ls"
+  },
+  {
+    "id": "ev-rename",
+    "name": {
+      "zh": "重命名",
+      "en": "Rename"
+    },
+    "description": {
+      "zh": "重命名选中的文件",
+      "en": "Rename the focused file"
+    },
+    "windows": "F2",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "重命名",
+      "rename"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "zhong ming ming zhongmingming z m m zmm zhong ming ming zhongmingming z m m zmm"
+  },
+  {
+    "id": "ev-delete",
+    "name": {
+      "zh": "删除到回收站",
+      "en": "Delete to recycle bin"
+    },
+    "description": {
+      "zh": "把选中项移到回收站",
+      "en": "Move selected items to the recycle bin"
+    },
+    "windows": "Delete",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "删除",
+      "delete"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "shan chu dao hui shou zhan shanchudaohuishouzhan s c d h s z scdhsz shan chu shanchu s c sc"
+  },
+  {
+    "id": "ev-delete-permanent",
+    "name": {
+      "zh": "永久删除",
+      "en": "Delete permanently"
+    },
+    "description": {
+      "zh": "不经过回收站直接删除",
+      "en": "Delete selected items permanently"
+    },
+    "windows": "Shift + Delete",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "永久删除",
+      "delete"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "yong jiu shan chu yongjiushanchu y j s c yjsc yong jiu shan chu yongjiushanchu y j s c yjsc"
+  },
+  {
+    "id": "ev-open",
+    "name": {
+      "zh": "打开选中项",
+      "en": "Open selected item"
+    },
+    "description": {
+      "zh": "用默认程序打开选中文件",
+      "en": "Open the selected file with its default app"
+    },
+    "windows": "Enter",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "打开",
+      "open"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "da kai xuan zhong xiang dakaixuanzhongxiang d k x z x dkxzx da kai dakai d k dk"
+  },
+  {
+    "id": "ev-open-path",
+    "name": {
+      "zh": "打开所在路径",
+      "en": "Open path"
+    },
+    "description": {
+      "zh": "打开文件所在的文件夹",
+      "en": "Open the containing folder"
+    },
+    "windows": "Ctrl + Enter",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "路径",
+      "path",
+      "文件夹"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "da kai suo zai lu jing dakaisuozailujing d k s z l j dkszlj lu jing   wen jian jia lujing wenjianjia l j   w j j lj wjj"
+  },
+  {
+    "id": "ev-properties",
+    "name": {
+      "zh": "查看属性",
+      "en": "Properties"
+    },
+    "description": {
+      "zh": "显示选中项的属性",
+      "en": "Show properties of selected items"
+    },
+    "windows": "Alt + Enter",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "属性",
+      "properties"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "cha kan shu xing chakanshuxing c k s x cksx shu xing shuxing s x sx"
+  },
+  {
+    "id": "ev-autofit",
+    "name": {
+      "zh": "自动调整列宽",
+      "en": "Auto-fit columns"
+    },
+    "description": {
+      "zh": "按内容自动调整列宽",
+      "en": "Auto-adjust column widths"
+    },
+    "windows": "Ctrl + +",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "列宽",
+      "columns"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "zi dong tiao zheng lie kuan zidongtiaozhengliekuan z d t z l k zdtzlk lie kuan liekuan l k lk"
+  },
+  {
+    "id": "ev-copy-path",
+    "name": {
+      "zh": "复制完整路径",
+      "en": "Copy full path"
+    },
+    "description": {
+      "zh": "复制选中项的完整路径和文件名",
+      "en": "Copy the full path and name"
+    },
+    "windows": "Ctrl + Shift + C",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "复制",
+      "路径",
+      "copy",
+      "path"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "fu zhi wan zheng lu jing fuzhiwanzhenglujing f z w z l j fzwzlj fu zhi   lu jing fuzhi lujing f z   l j fz lj"
+  },
+  {
+    "id": "ev-context-menu",
+    "name": {
+      "zh": "打开右键菜单",
+      "en": "Context menu"
+    },
+    "description": {
+      "zh": "显示选中项的上下文菜单",
+      "en": "Show the item context menu"
+    },
+    "windows": "Shift + F10",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "右键",
+      "菜单",
+      "menu"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "da kai you jian cai dan dakaiyoujiancaidan d k y j c d dkyjcd you jian   cai dan youjian caidan y j   c d yj cd"
+  },
+  {
+    "id": "ev-help",
+    "name": {
+      "zh": "帮助",
+      "en": "Help"
+    },
+    "description": {
+      "zh": "打开帮助窗口",
+      "en": "Open the help window"
+    },
+    "windows": "F1",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "帮助",
+      "help"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "bang zhu bangzhu b z bz bang zhu bangzhu b z bz"
+  },
+  {
+    "id": "ev-refresh",
+    "name": {
+      "zh": "刷新索引信息",
+      "en": "Reload indexes"
+    },
+    "description": {
+      "zh": "重新读取图标、大小、日期等",
+      "en": "Reload icons, sizes and dates"
+    },
+    "windows": "F5",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "刷新",
+      "refresh"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "shua xin suo yin xin xi shuaxinsuoyinxinxi s x s y x x sxsyxx shua xin shuaxin s x sx"
+  },
+  {
+    "id": "ev-fullscreen",
+    "name": {
+      "zh": "全屏",
+      "en": "Full screen"
+    },
+    "description": {
+      "zh": "切换全屏显示",
+      "en": "Toggle full-screen mode"
+    },
+    "windows": "F11",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "全屏",
+      "fullscreen"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "quan ping quanping q p qp quan ping quanping q p qp"
+  },
+  {
+    "id": "ev-new-window",
+    "name": {
+      "zh": "新建搜索窗口",
+      "en": "New search window"
+    },
+    "description": {
+      "zh": "打开一个新的搜索窗口",
+      "en": "Open a new search window"
+    },
+    "windows": "Ctrl + N",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "新窗口",
+      "new window"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "xin jian sou suo chuang kou xinjiansousuochuangkou x j s s c k xjssck xin chuang kou xinchuangkou x c k xck"
+  },
+  {
+    "id": "ev-options",
+    "name": {
+      "zh": "打开选项",
+      "en": "Options"
+    },
+    "description": {
+      "zh": "打开 Everything 选项窗口",
+      "en": "Open the Everything options"
+    },
+    "windows": "Ctrl + P",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "设置",
+      "options",
+      "设置"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "da kai xuan xiang dakaixuanxiang d k x x dkxx she zhi   she zhi shezhi shezhi s z   s z sz sz"
+  },
+  {
+    "id": "ev-exit",
+    "name": {
+      "zh": "退出 Everything",
+      "en": "Exit Everything"
+    },
+    "description": {
+      "zh": "关闭并退出程序",
+      "en": "Close and exit the program"
+    },
+    "windows": "Ctrl + Q",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "退出",
+      "exit"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "tui chu   e v e r y t h i n g tuichu everything t c   e v e r y t h i n g tc everything tui chu tuichu t c tc"
+  },
+  {
+    "id": "ev-toggle-regex",
+    "name": {
+      "zh": "切换正则搜索",
+      "en": "Toggle regex"
+    },
+    "description": {
+      "zh": "启用或关闭正则表达式搜索",
+      "en": "Enable or disable regex search"
+    },
+    "windows": "Ctrl + R",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "正则",
+      "regex"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "qie huan zheng ze sou suo qiehuanzhengzesousuo q h z z s s qhzzss zheng ze zhengze z z zz"
+  },
+  {
+    "id": "ev-toggle-case",
+    "name": {
+      "zh": "切换区分大小写",
+      "en": "Toggle match case"
+    },
+    "description": {
+      "zh": "启用或关闭大小写匹配",
+      "en": "Enable or disable case matching"
+    },
+    "windows": "Ctrl + I",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "大小写",
+      "case"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "qie huan qu fen da xiao xie qiehuanqufendaxiaoxie q h q f d x x qhqfdxx da xiao xie daxiaoxie d x x dxx"
+  },
+  {
+    "id": "ev-toggle-wholeword",
+    "name": {
+      "zh": "切换全字匹配",
+      "en": "Toggle whole word"
+    },
+    "description": {
+      "zh": "启用或关闭全词匹配",
+      "en": "Enable or disable whole-word matching"
+    },
+    "windows": "Ctrl + B",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "全字",
+      "whole word"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "qie huan quan zi pi pei qiehuanquanzipipei q h q z p p qhqzpp quan zi quanzi q z qz"
+  },
+  {
+    "id": "ev-toggle-path",
+    "name": {
+      "zh": "切换匹配路径",
+      "en": "Toggle match path"
+    },
+    "description": {
+      "zh": "让搜索同时匹配文件路径",
+      "en": "Include the full path when matching"
+    },
+    "windows": "Ctrl + U",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "路径",
+      "path"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "qie huan pi pei lu jing qiehuanpipeilujing q h p p l j qhpplj lu jing lujing l j lj"
+  },
+  {
+    "id": "ev-bookmark",
+    "name": {
+      "zh": "收藏当前搜索",
+      "en": "Bookmark search"
+    },
+    "description": {
+      "zh": "把当前搜索条件加入书签",
+      "en": "Bookmark the current search"
+    },
+    "windows": "Ctrl + D",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "书签",
+      "bookmark"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "shou cang dang qian sou suo shoucangdangqiansousuo s c d q s s scdqss shu qian shuqian s q sq"
+  },
+  {
+    "id": "ev-export",
+    "name": {
+      "zh": "导出结果",
+      "en": "Export results"
+    },
+    "description": {
+      "zh": "把结果导出为文件列表 / CSV / TXT",
+      "en": "Export results as file list, CSV or TXT"
+    },
+    "windows": "Ctrl + S",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "导出",
+      "export"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "dao chu jie guo daochujieguo d c j g dcjg dao chu daochu d c dc"
+  },
+  {
+    "id": "ev-always-on-top",
+    "name": {
+      "zh": "窗口置顶",
+      "en": "Always on top"
+    },
+    "description": {
+      "zh": "让窗口保持置顶",
+      "en": "Keep the window always on top"
+    },
+    "windows": "Ctrl + T",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "置顶",
+      "top"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "chuang kou zhi ding chuangkouzhiding c k z d ckzd zhi ding zhiding z d zd"
+  },
+  {
+    "id": "ev-toggle-preview",
+    "name": {
+      "zh": "切换预览窗格",
+      "en": "Toggle preview pane"
+    },
+    "description": {
+      "zh": "显示或隐藏预览窗格",
+      "en": "Show or hide the preview pane"
+    },
+    "windows": "Alt + P",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "预览",
+      "preview"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "qie huan yu lan chuang ge qiehuanyulanchuangge q h y l c g qhylcg yu lan yulan y l yl"
+  },
+  {
+    "id": "ev-sort-name",
+    "name": {
+      "zh": "按名称排序",
+      "en": "Sort by name"
+    },
+    "description": {
+      "zh": "结果按名称排序",
+      "en": "Sort results by name"
+    },
+    "windows": "Ctrl + 1",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "排序",
+      "sort",
+      "名称"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "an ming cheng pai xu anmingchengpaixu a m c p x amcpx pai xu   ming cheng paixu mingcheng p x   m c px mc"
+  },
+  {
+    "id": "ev-sort-path",
+    "name": {
+      "zh": "按路径排序",
+      "en": "Sort by path"
+    },
+    "description": {
+      "zh": "结果按路径排序",
+      "en": "Sort results by path"
+    },
+    "windows": "Ctrl + 2",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "排序",
+      "sort",
+      "路径"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "an lu jing pai xu anlujingpaixu a l j p x aljpx pai xu   lu jing paixu lujing p x   l j px lj"
+  },
+  {
+    "id": "ev-sort-size",
+    "name": {
+      "zh": "按大小排序",
+      "en": "Sort by size"
+    },
+    "description": {
+      "zh": "结果按文件大小排序",
+      "en": "Sort results by size"
+    },
+    "windows": "Ctrl + 3",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "排序",
+      "sort",
+      "大小"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "an da xiao pai xu andaxiaopaixu a d x p x adxpx pai xu   da xiao paixu daxiao p x   d x px dx"
+  },
+  {
+    "id": "ev-sort-date",
+    "name": {
+      "zh": "按修改日期排序",
+      "en": "Sort by date modified"
+    },
+    "description": {
+      "zh": "结果按修改时间排序",
+      "en": "Sort results by date modified"
+    },
+    "windows": "Ctrl + 6",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "排序",
+      "sort",
+      "日期"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "an xiu gai ri qi pai xu anxiugairiqipaixu a x g r q p x axgrqpx pai xu   ri qi paixu riqi p x   r q px rq"
+  },
+  {
+    "id": "ev-next-window",
+    "name": {
+      "zh": "切换窗口",
+      "en": "Cycle windows"
+    },
+    "description": {
+      "zh": "在打开的窗口之间切换",
+      "en": "Cycle between open windows"
+    },
+    "windows": "Ctrl + Tab",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "切换",
+      "window"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "qie huan chuang kou qiehuanchuangkou q h c k qhck qie huan qiehuan q h qh"
+  },
+  {
+    "id": "ev-close-window",
+    "name": {
+      "zh": "关闭窗口",
+      "en": "Close window"
+    },
+    "description": {
+      "zh": "关闭当前 Everything 窗口",
+      "en": "Close the current window"
+    },
+    "windows": "Ctrl + W / Esc",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "关闭",
+      "close"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "guan bi chuang kou guanbichuangkou g b c k gbck guan bi guanbi g b gb"
+  },
+  {
+    "id": "ev-search-history",
+    "name": {
+      "zh": "查看搜索历史",
+      "en": "Show search history"
+    },
+    "description": {
+      "zh": "列出所有历史搜索",
+      "en": "Show all previous searches"
+    },
+    "windows": "Ctrl + H",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "历史",
+      "history"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "cha kan sou suo li shi chakansousuolishi c k s s l s ckssls li shi lishi l s ls"
+  },
+  {
+    "id": "ev-prev-search",
+    "name": {
+      "zh": "上一个搜索",
+      "en": "Previous search"
+    },
+    "description": {
+      "zh": "回到上一次的搜索条件",
+      "en": "Go back to the previous search"
+    },
+    "windows": "Alt + ←",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "后退",
+      "previous"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "shang yi ge sou suo shangyigesousuo s y g s s sygss hou tui houtui h t ht"
+  },
+  {
+    "id": "ev-next-search",
+    "name": {
+      "zh": "下一个搜索",
+      "en": "Next search"
+    },
+    "description": {
+      "zh": "前进到下一次的搜索条件",
+      "en": "Go forward to the next search"
+    },
+    "windows": "Alt + →",
+    "mac": "—",
+    "linux": "—",
+    "keywords": [
+      "前进",
+      "next"
+    ],
+    "appId": "everything",
+    "category": "productivity",
+    "type": "software",
+    "pinyin": "xia yi ge sou suo xiayigesousuo x y g s s xygss qian jin qianjin q j qj"
+  }
+]

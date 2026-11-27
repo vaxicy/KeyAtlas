@@ -2800,5 +2800,108 @@
     "source": "community",
     "popular": false,
     "sortKey": "Douyin"
+  },
+  {
+    "id": "everything",
+    "name": {
+      "zh": "Everything",
+      "en": "Everything"
+    },
+    "category": "productivity",
+    "icon": "🔍",
+    "type": "software",
+    "popular": true,
+    "file": "everything.json",
+    "source": "official"
+  },
+  {
+    "id": "wps",
+    "name": {
+      "zh": "WPS Office",
+      "en": "WPS Office"
+    },
+    "category": "productivity",
+    "icon": "📄",
+    "type": "software",
+    "popular": true,
+    "sortKey": "Wps",
+    "file": "wps.json",
+    "source": "official"
+  },
+  {
+    "id": "typora",
+    "name": {
+      "zh": "Typora",
+      "en": "Typora"
+    },
+    "category": "productivity",
+    "icon": "📝",
+    "type": "software",
+    "popular": true,
+    "file": "typora.json",
+    "source": "community"
+  },
+  {
+    "id": "utools",
+    "name": {
+      "zh": "uTools",
+      "en": "uTools"
+    },
+    "category": "productivity",
+    "icon": "⚡",
+    "type": "software",
+    "sortKey": "uTools",
+    "file": "utools.json",
+    "source": "official"
+  },
+  {
+    "id": "cmd",
+    "name": {
+      "zh": "命令提示符",
+      "en": "Command Prompt"
+    },
+    "category": "system",
+    "icon": "🖤",
+    "type": "software",
+    "sortKey": "Mingling",
+    "file": "cmd.json",
+    "source": "official"
+  },
+  {
+    "id": "coreldraw",
+    "name": {
+      "zh": "CorelDRAW",
+      "en": "CorelDRAW"
+    },
+    "category": "design",
+    "icon": "🖌️",
+    "type": "software",
+    "popular": true,
+    "file": "coreldraw.json",
+    "source": "community"
+  },
+  {
+    "id": "kitty",
+    "name": {
+      "zh": "kitty",
+      "en": "kitty"
+    },
+    "category": "development",
+    "icon": "🐱",
+    "type": "software",
+    "file": "kitty.json",
+    "source": "official"
+  },
+  {
+    "id": "mysqlworkbench",
+    "name": {
+      "zh": "MySQL Workbench",
+      "en": "MySQL Workbench"
+    },
+    "category": "development",
+    "icon": "🐬",
+    "type": "software",
+    "file": "mysqlworkbench.json",
+    "source": "official"
   }
 ]

@@ -152,5 +152,994 @@
     "category": "design",
     "type": "software",
     "pinyin": "guan bi tan ceng guanbitanceng g b t c gbtc guan bi guanbi g b gb"
+  },
+  {
+    "id": "lh-copy",
+    "source": "official",
+    "name": {
+      "zh": "复制",
+      "en": "Copy"
+    },
+    "description": {
+      "zh": "复制选中的对象",
+      "en": "Copy the selection"
+    },
+    "windows": "Ctrl + C",
+    "mac": "⌘ C",
+    "linux": "—",
+    "keywords": [
+      "复制",
+      "copy"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "fu zhi fuzhi f z fz fu zhi fuzhi f z fz"
+  },
+  {
+    "id": "lh-cut",
+    "source": "official",
+    "name": {
+      "zh": "剪切",
+      "en": "Cut"
+    },
+    "description": {
+      "zh": "剪切选中的对象",
+      "en": "Cut the selection"
+    },
+    "windows": "Ctrl + X",
+    "mac": "⌘ X",
+    "linux": "—",
+    "keywords": [
+      "剪切",
+      "cut"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "jian qie jianqie j q jq jian qie jianqie j q jq"
+  },
+  {
+    "id": "lh-paste",
+    "source": "official",
+    "name": {
+      "zh": "粘贴",
+      "en": "Paste"
+    },
+    "description": {
+      "zh": "粘贴剪贴板内容",
+      "en": "Paste from clipboard"
+    },
+    "windows": "Ctrl + V",
+    "mac": "⌘ V",
+    "linux": "—",
+    "keywords": [
+      "粘贴",
+      "paste"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "nian tie niantie n t nt nian tie niantie n t nt"
+  },
+  {
+    "id": "lh-bring-forward",
+    "source": "official",
+    "name": {
+      "zh": "移到上层",
+      "en": "Bring forward"
+    },
+    "description": {
+      "zh": "把对象上移一层",
+      "en": "Move the object up one layer"
+    },
+    "windows": "Alt + Ctrl + ]",
+    "mac": "⌥ ⌘ ]",
+    "linux": "—",
+    "keywords": [
+      "图层",
+      "layer"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "yi dao shang ceng yidaoshangceng y d s c ydsc tu ceng tuceng t c tc"
+  },
+  {
+    "id": "lh-send-backward",
+    "source": "official",
+    "name": {
+      "zh": "移到下层",
+      "en": "Send backward"
+    },
+    "description": {
+      "zh": "把对象下移一层",
+      "en": "Move the object down one layer"
+    },
+    "windows": "Alt + Ctrl + [",
+    "mac": "⌥ ⌘ [",
+    "linux": "—",
+    "keywords": [
+      "图层",
+      "layer"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "yi dao xia ceng yidaoxiaceng y d x c ydxc tu ceng tuceng t c tc"
+  },
+  {
+    "id": "lh-delete",
+    "source": "official",
+    "name": {
+      "zh": "删除",
+      "en": "Delete"
+    },
+    "description": {
+      "zh": "删除选中的对象",
+      "en": "Delete the selection"
+    },
+    "windows": "Del",
+    "mac": "Delete",
+    "linux": "—",
+    "keywords": [
+      "删除",
+      "delete"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "shan chu shanchu s c sc shan chu shanchu s c sc"
+  },
+  {
+    "id": "lh-select-tool",
+    "source": "official",
+    "name": {
+      "zh": "选择工具",
+      "en": "Select tool"
+    },
+    "description": {
+      "zh": "切换到选择工具",
+      "en": "Switch to the select tool"
+    },
+    "windows": "V",
+    "mac": "V",
+    "linux": "—",
+    "keywords": [
+      "选择",
+      "select"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "xuan ze gong ju xuanzegongju x z g j xzgj xuan ze xuanze x z xz"
+  },
+  {
+    "id": "lh-hand-tool",
+    "source": "official",
+    "name": {
+      "zh": "视图移动",
+      "en": "Pan view"
+    },
+    "description": {
+      "zh": "切换到抓手工具移动画布",
+      "en": "Pan the canvas"
+    },
+    "windows": "H",
+    "mac": "H",
+    "linux": "—",
+    "keywords": [
+      "平移",
+      "pan"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "shi tu yi dong shituyidong s t y d styd ping yi pingyi p y py"
+  },
+  {
+    "id": "lh-temp-pan",
+    "source": "official",
+    "name": {
+      "zh": "临时移动",
+      "en": "Temporary pan"
+    },
+    "description": {
+      "zh": "按住空格临时拖动画布",
+      "en": "Hold Space to pan temporarily"
+    },
+    "windows": "按住空格",
+    "mac": "按住空格",
+    "linux": "—",
+    "keywords": [
+      "平移",
+      "space"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "lin shi yi dong linshiyidong l s y d lsyd ping yi pingyi p y py"
+  },
+  {
+    "id": "lh-mindmap",
+    "source": "official",
+    "name": {
+      "zh": "思维导图",
+      "en": "Mind map"
+    },
+    "description": {
+      "zh": "新建思维导图节点",
+      "en": "Create a mind map node"
+    },
+    "windows": "M",
+    "mac": "M",
+    "linux": "—",
+    "keywords": [
+      "思维导图",
+      "mindmap"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "si wei dao tu siweidaotu s w d t swdt si wei dao tu siweidaotu s w d t swdt"
+  },
+  {
+    "id": "lh-rect",
+    "source": "official",
+    "name": {
+      "zh": "矩形",
+      "en": "Rectangle"
+    },
+    "description": {
+      "zh": "绘制矩形",
+      "en": "Draw a rectangle"
+    },
+    "windows": "R",
+    "mac": "R",
+    "linux": "—",
+    "keywords": [
+      "矩形",
+      "rectangle"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "ju xing juxing j x jx ju xing juxing j x jx"
+  },
+  {
+    "id": "lh-ellipse",
+    "source": "official",
+    "name": {
+      "zh": "圆形",
+      "en": "Ellipse"
+    },
+    "description": {
+      "zh": "绘制圆形或椭圆",
+      "en": "Draw an ellipse"
+    },
+    "windows": "O",
+    "mac": "O",
+    "linux": "—",
+    "keywords": [
+      "圆形",
+      "ellipse"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "yuan xing yuanxing y x yx yuan xing yuanxing y x yx"
+  },
+  {
+    "id": "lh-sticky",
+    "source": "official",
+    "name": {
+      "zh": "便签",
+      "en": "Sticky note"
+    },
+    "description": {
+      "zh": "添加便签",
+      "en": "Add a sticky note"
+    },
+    "windows": "N",
+    "mac": "N",
+    "linux": "—",
+    "keywords": [
+      "便签",
+      "note"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "bian qian bianqian b q bq bian qian bianqian b q bq"
+  },
+  {
+    "id": "lh-text",
+    "source": "official",
+    "name": {
+      "zh": "文字",
+      "en": "Text"
+    },
+    "description": {
+      "zh": "添加文字",
+      "en": "Add text"
+    },
+    "windows": "T",
+    "mac": "T",
+    "linux": "—",
+    "keywords": [
+      "文字",
+      "text"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "wen zi wenzi w z wz wen zi wenzi w z wz"
+  },
+  {
+    "id": "lh-pen",
+    "source": "official",
+    "name": {
+      "zh": "画笔",
+      "en": "Pen"
+    },
+    "description": {
+      "zh": "切换到画笔工具",
+      "en": "Switch to the pen tool"
+    },
+    "windows": "P",
+    "mac": "P",
+    "linux": "—",
+    "keywords": [
+      "画笔",
+      "pen"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "hua bi huabi h b hb hua bi huabi h b hb"
+  },
+  {
+    "id": "lh-eraser",
+    "source": "official",
+    "name": {
+      "zh": "橡皮",
+      "en": "Eraser"
+    },
+    "description": {
+      "zh": "擦除画布上的笔迹",
+      "en": "Erase strokes"
+    },
+    "windows": "Shift + Del",
+    "mac": "⇧ ⌘",
+    "linux": "—",
+    "keywords": [
+      "橡皮",
+      "eraser"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "xiang pi xiangpi x p xp xiang pi xiangpi x p xp"
+  },
+  {
+    "id": "lh-polyline",
+    "source": "official",
+    "name": {
+      "zh": "折线连线",
+      "en": "Polyline connector"
+    },
+    "description": {
+      "zh": "绘制折线连接线",
+      "en": "Draw a polyline connector"
+    },
+    "windows": "X",
+    "mac": "X",
+    "linux": "—",
+    "keywords": [
+      "连线",
+      "connector"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "zhe xian lian xian zhexianlianxian z x l x zxlx lian xian lianxian l x lx"
+  },
+  {
+    "id": "lh-line",
+    "source": "official",
+    "name": {
+      "zh": "直线连线",
+      "en": "Straight connector"
+    },
+    "description": {
+      "zh": "绘制直线连接线",
+      "en": "Draw a straight connector"
+    },
+    "windows": "L",
+    "mac": "L",
+    "linux": "—",
+    "keywords": [
+      "连线",
+      "connector"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "zhi xian lian xian zhixianlianxian z x l x zxlx lian xian lianxian l x lx"
+  },
+  {
+    "id": "lh-move-endpoint",
+    "source": "official",
+    "name": {
+      "zh": "移动连线端点",
+      "en": "Move connector endpoint"
+    },
+    "description": {
+      "zh": "按住修饰键拖动连线端点",
+      "en": "Hold the modifier to move an endpoint"
+    },
+    "windows": "按住 Ctrl",
+    "mac": "按住 ⌘",
+    "linux": "—",
+    "keywords": [
+      "连线",
+      "endpoint"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "yi dong lian xian duan dian yidonglianxianduandian y d l x d d ydlxdd lian xian lianxian l x lx"
+  },
+  {
+    "id": "lh-image",
+    "source": "official",
+    "name": {
+      "zh": "插入图片",
+      "en": "Insert image"
+    },
+    "description": {
+      "zh": "插入本地图片",
+      "en": "Insert an image"
+    },
+    "windows": "Shift + Ctrl + K",
+    "mac": "⇧ ⌘ K",
+    "linux": "—",
+    "keywords": [
+      "图片",
+      "image"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "cha ru tu pian charutupian c r t p crtp tu pian tupian t p tp"
+  },
+  {
+    "id": "lh-sticker",
+    "source": "official",
+    "name": {
+      "zh": "贴纸",
+      "en": "Sticker"
+    },
+    "description": {
+      "zh": "添加贴纸元素",
+      "en": "Add a sticker"
+    },
+    "windows": "E",
+    "mac": "E",
+    "linux": "—",
+    "keywords": [
+      "贴纸",
+      "sticker"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "tie zhi tiezhi t z tz tie zhi tiezhi t z tz"
+  },
+  {
+    "id": "lh-hyperlink",
+    "source": "official",
+    "name": {
+      "zh": "链接",
+      "en": "Link"
+    },
+    "description": {
+      "zh": "为对象添加链接",
+      "en": "Add a link to the object"
+    },
+    "windows": "Shift + L",
+    "mac": "⇧ L",
+    "linux": "—",
+    "keywords": [
+      "链接",
+      "link"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "lian jie lianjie l j lj lian jie lianjie l j lj"
+  },
+  {
+    "id": "lh-fit",
+    "source": "official",
+    "name": {
+      "zh": "全览",
+      "en": "Zoom to fit"
+    },
+    "description": {
+      "zh": "缩放到显示全部内容",
+      "en": "Fit the whole canvas"
+    },
+    "windows": "F",
+    "mac": "F",
+    "linux": "—",
+    "keywords": [
+      "全览",
+      "fit"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "quan lan quanlan q l ql quan lan quanlan q l ql"
+  },
+  {
+    "id": "lh-zoom-100",
+    "source": "official",
+    "name": {
+      "zh": "100% 显示",
+      "en": "Zoom to 100%"
+    },
+    "description": {
+      "zh": "恢复到 100% 缩放",
+      "en": "Reset zoom to 100%"
+    },
+    "windows": "Ctrl + 0",
+    "mac": "⌘ 0",
+    "linux": "—",
+    "keywords": [
+      "缩放",
+      "zoom"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "1 0 0 %   xian shi 100% xianshi 1 0 0 %   x s 100% xs suo fang suofang s f sf"
+  },
+  {
+    "id": "lh-zoom-in",
+    "source": "official",
+    "name": {
+      "zh": "放大",
+      "en": "Zoom in"
+    },
+    "description": {
+      "zh": "放大画布",
+      "en": "Zoom in"
+    },
+    "windows": "Ctrl + +",
+    "mac": "⌘ +",
+    "linux": "—",
+    "keywords": [
+      "放大",
+      "zoom"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "fang da fangda f d fd fang da fangda f d fd"
+  },
+  {
+    "id": "lh-zoom-out",
+    "source": "official",
+    "name": {
+      "zh": "缩小",
+      "en": "Zoom out"
+    },
+    "description": {
+      "zh": "缩小画布",
+      "en": "Zoom out"
+    },
+    "windows": "Ctrl + -",
+    "mac": "⌘ -",
+    "linux": "—",
+    "keywords": [
+      "缩小",
+      "zoom"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "suo xiao suoxiao s x sx suo xiao suoxiao s x sx"
+  },
+  {
+    "id": "lh-bold",
+    "source": "official",
+    "name": {
+      "zh": "加粗",
+      "en": "Bold"
+    },
+    "description": {
+      "zh": "把文字加粗",
+      "en": "Bold the text"
+    },
+    "windows": "Ctrl + B",
+    "mac": "⌘ B",
+    "linux": "—",
+    "keywords": [
+      "加粗",
+      "bold"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "jia cu jiacu j c jc jia cu jiacu j c jc"
+  },
+  {
+    "id": "lh-pan-horizontal",
+    "source": "official",
+    "name": {
+      "zh": "左右拖动画布",
+      "en": "Pan horizontally"
+    },
+    "description": {
+      "zh": "用修饰键加滚轮左右移动画布",
+      "en": "Pan horizontally with the wheel"
+    },
+    "windows": "Shift + 鼠标滚轮",
+    "mac": "⌘ + 鼠标滚轮",
+    "linux": "—",
+    "keywords": [
+      "平移",
+      "pan"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "zuo you tuo dong hua bu zuoyoutuodonghuabu z y t d h b zytdhb ping yi pingyi p y py"
+  },
+  {
+    "id": "lh-pan-vertical",
+    "source": "official",
+    "name": {
+      "zh": "上下拖动画布",
+      "en": "Pan vertically"
+    },
+    "description": {
+      "zh": "用鼠标滚轮上下移动画布",
+      "en": "Pan vertically with the wheel"
+    },
+    "windows": "鼠标滚轮",
+    "mac": "鼠标滚轮",
+    "linux": "—",
+    "keywords": [
+      "平移",
+      "pan"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "shang xia tuo dong hua bu shangxiatuodonghuabu s x t d h b sxtdhb ping yi pingyi p y py"
+  },
+  {
+    "id": "lh-distribute-h",
+    "source": "official",
+    "name": {
+      "zh": "水平平均分布",
+      "en": "Distribute horizontally"
+    },
+    "description": {
+      "zh": "把多个对象水平等距分布",
+      "en": "Distribute objects horizontally"
+    },
+    "windows": "Shift + Alt + H",
+    "mac": "⌃ ⌥ H",
+    "linux": "—",
+    "keywords": [
+      "分布",
+      "distribute"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "shui ping ping jun fen bu shuipingpingjunfenbu s p p j f b sppjfb fen bu fenbu f b fb"
+  },
+  {
+    "id": "lh-distribute-v",
+    "source": "official",
+    "name": {
+      "zh": "垂直平均分布",
+      "en": "Distribute vertically"
+    },
+    "description": {
+      "zh": "把多个对象垂直等距分布",
+      "en": "Distribute objects vertically"
+    },
+    "windows": "Shift + Alt + V",
+    "mac": "⌃ ⌥ V",
+    "linux": "—",
+    "keywords": [
+      "分布",
+      "distribute"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "chui zhi ping jun fen bu chuizhipingjunfenbu c z p j f b czpjfb fen bu fenbu f b fb"
+  },
+  {
+    "id": "lh-align-left",
+    "source": "official",
+    "name": {
+      "zh": "左对齐",
+      "en": "Align left"
+    },
+    "description": {
+      "zh": "把选中对象左对齐",
+      "en": "Align objects left"
+    },
+    "windows": "Alt + A",
+    "mac": "⌥ A",
+    "linux": "—",
+    "keywords": [
+      "对齐",
+      "align"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "zuo dui qi zuoduiqi z d q zdq dui qi duiqi d q dq"
+  },
+  {
+    "id": "lh-align-center-h",
+    "source": "official",
+    "name": {
+      "zh": "左右居中对齐",
+      "en": "Align horizontal center"
+    },
+    "description": {
+      "zh": "把选中对象水平居中对齐",
+      "en": "Align objects to the horizontal center"
+    },
+    "windows": "Alt + H",
+    "mac": "⌥ H",
+    "linux": "—",
+    "keywords": [
+      "对齐",
+      "align"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "zuo you ju zhong dui qi zuoyoujuzhongduiqi z y j z d q zyjzdq dui qi duiqi d q dq"
+  },
+  {
+    "id": "lh-align-right",
+    "source": "official",
+    "name": {
+      "zh": "右对齐",
+      "en": "Align right"
+    },
+    "description": {
+      "zh": "把选中对象右对齐",
+      "en": "Align objects right"
+    },
+    "windows": "Alt + D",
+    "mac": "⌥ D",
+    "linux": "—",
+    "keywords": [
+      "对齐",
+      "align"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "you dui qi youduiqi y d q ydq dui qi duiqi d q dq"
+  },
+  {
+    "id": "lh-align-top",
+    "source": "official",
+    "name": {
+      "zh": "顶对齐",
+      "en": "Align top"
+    },
+    "description": {
+      "zh": "把选中对象顶部对齐",
+      "en": "Align objects to the top"
+    },
+    "windows": "Alt + W",
+    "mac": "⌥ W",
+    "linux": "—",
+    "keywords": [
+      "对齐",
+      "align"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "ding dui qi dingduiqi d d q ddq dui qi duiqi d q dq"
+  },
+  {
+    "id": "lh-align-center-v",
+    "source": "official",
+    "name": {
+      "zh": "上下居中对齐",
+      "en": "Align vertical center"
+    },
+    "description": {
+      "zh": "把选中对象垂直居中对齐",
+      "en": "Align objects to the vertical center"
+    },
+    "windows": "Alt + V",
+    "mac": "⌥ V",
+    "linux": "—",
+    "keywords": [
+      "对齐",
+      "align"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "shang xia ju zhong dui qi shangxiajuzhongduiqi s x j z d q sxjzdq dui qi duiqi d q dq"
+  },
+  {
+    "id": "lh-align-bottom",
+    "source": "official",
+    "name": {
+      "zh": "底对齐",
+      "en": "Align bottom"
+    },
+    "description": {
+      "zh": "把选中对象底部对齐",
+      "en": "Align objects to the bottom"
+    },
+    "windows": "Alt + S",
+    "mac": "⌥ S",
+    "linux": "—",
+    "keywords": [
+      "对齐",
+      "align"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "di dui qi diduiqi d d q ddq dui qi duiqi d q dq"
+  },
+  {
+    "id": "lh-multi-select",
+    "source": "official",
+    "name": {
+      "zh": "多选",
+      "en": "Multi-select"
+    },
+    "description": {
+      "zh": "按住 Shift 后点击多选",
+      "en": "Hold Shift to select multiple"
+    },
+    "windows": "按住 Shift",
+    "mac": "按住 ⇧",
+    "linux": "—",
+    "keywords": [
+      "多选",
+      "select"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "duo xuan duoxuan d x dx duo xuan duoxuan d x dx"
+  },
+  {
+    "id": "lh-drag-axis",
+    "source": "official",
+    "name": {
+      "zh": "沿单轴拖拽",
+      "en": "Constrain drag axis"
+    },
+    "description": {
+      "zh": "按住修饰键沿垂直轴拖动",
+      "en": "Hold the modifier to constrain dragging"
+    },
+    "windows": "Alt + 拖拽",
+    "mac": "⌥ + 拖拽",
+    "linux": "—",
+    "keywords": [
+      "拖拽",
+      "drag"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "yan dan zhou tuo zhuai yandanzhoutuozhuai y d z t z ydztz tuo zhuai tuozhuai t z tz"
+  },
+  {
+    "id": "lh-force-axis",
+    "source": "official",
+    "name": {
+      "zh": "强制水平 / 垂直移动",
+      "en": "Force horizontal or vertical move"
+    },
+    "description": {
+      "zh": "按住 Shift 时只做水平或垂直移动",
+      "en": "Hold Shift to lock to one axis"
+    },
+    "windows": "Shift + 移动",
+    "mac": "⇧ + 移动",
+    "linux": "—",
+    "keywords": [
+      "移动",
+      "move"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "qiang zhi shui ping   /   chui zhi yi dong qiangzhishuiping / chuizhiyidong q z s p   /   c z y d qzsp / czyd yi dong yidong y d yd"
+  },
+  {
+    "id": "lh-scale-center",
+    "source": "official",
+    "name": {
+      "zh": "中心缩放",
+      "en": "Scale from center"
+    },
+    "description": {
+      "zh": "按住 Alt 缩放时以中心为基准",
+      "en": "Hold Alt to scale from the center"
+    },
+    "windows": "Alt + 鼠标缩放",
+    "mac": "⌥ + 鼠标缩放",
+    "linux": "—",
+    "keywords": [
+      "缩放",
+      "scale"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "zhong xin suo fang zhongxinsuofang z x s f zxsf suo fang suofang s f sf"
+  },
+  {
+    "id": "lh-scale-proportional",
+    "source": "official",
+    "name": {
+      "zh": "等比缩放",
+      "en": "Proportional scale"
+    },
+    "description": {
+      "zh": "按住 Shift 缩放时保持比例",
+      "en": "Hold Shift to keep the aspect ratio"
+    },
+    "windows": "Shift + 鼠标缩放",
+    "mac": "⇧ + 鼠标缩放",
+    "linux": "—",
+    "keywords": [
+      "缩放",
+      "scale"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "deng bi suo fang dengbisuofang d b s f dbsf suo fang suofang s f sf"
+  },
+  {
+    "id": "lh-rotate-segment",
+    "source": "official",
+    "name": {
+      "zh": "线段旋转",
+      "en": "Rotate segment"
+    },
+    "description": {
+      "zh": "按住 Shift 拖拽线段进行旋转",
+      "en": "Hold Shift and drag a segment to rotate"
+    },
+    "windows": "Shift + 拖拽线段",
+    "mac": "⇧ + 拖拽线段",
+    "linux": "—",
+    "keywords": [
+      "旋转",
+      "rotate"
+    ],
+    "appId": "lanhu",
+    "type": "software",
+    "category": "design",
+    "pinyin": "xian duan xuan zhuan xianduanxuanzhuan x d x z xdxz xuan zhuan xuanzhuan x z xz"
   }
 ]

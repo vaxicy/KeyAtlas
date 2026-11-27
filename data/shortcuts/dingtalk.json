@@ -261,5 +261,743 @@
       "jump"
     ],
     "pinyin": "qie huan biao qian ye qiehuanbiaoqianye q h b q y qhbqy biao qian ye   qie huan biaoqianye qiehuan b q y   q h bqy qh"
+  },
+  {
+    "id": "ddoc-bold",
+    "source": "official",
+    "name": {
+      "zh": "文档：加粗",
+      "en": "Docs: Bold"
+    },
+    "description": {
+      "zh": "把选中文本加粗",
+      "en": "Bold the selection"
+    },
+    "windows": "Ctrl + B",
+    "mac": "⌘ B",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "加粗",
+      "bold"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： jia cu wendang：jiacu w d ： j c wd：jc wen dang   jia cu wendang jiacu w d   j c wd jc"
+  },
+  {
+    "id": "ddoc-italic",
+    "source": "official",
+    "name": {
+      "zh": "文档：斜体",
+      "en": "Docs: Italic"
+    },
+    "description": {
+      "zh": "把选中文本设为斜体",
+      "en": "Italicize the selection"
+    },
+    "windows": "Ctrl + I",
+    "mac": "⌘ I",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "斜体",
+      "italic"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： xie ti wendang：xieti w d ： x t wd：xt wen dang   xie ti wendang xieti w d   x t wd xt"
+  },
+  {
+    "id": "ddoc-strike",
+    "source": "official",
+    "name": {
+      "zh": "文档：删除线",
+      "en": "Docs: Strikethrough"
+    },
+    "description": {
+      "zh": "给选中文本加删除线",
+      "en": "Strike through the selection"
+    },
+    "windows": "Ctrl + Shift + X",
+    "mac": "⌘ ⇧ X",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "删除线"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： shan chu xian wendang：shanchuxian w d ： s c x wd：scx wen dang   shan chu xian wendang shanchuxian w d   s c x wd scx"
+  },
+  {
+    "id": "ddoc-underline",
+    "source": "official",
+    "name": {
+      "zh": "文档：下划线",
+      "en": "Docs: Underline"
+    },
+    "description": {
+      "zh": "给选中文本加下划线",
+      "en": "Underline the selection"
+    },
+    "windows": "Ctrl + U",
+    "mac": "⌘ U",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "下划线"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： xia hua xian wendang：xiahuaxian w d ： x h x wd：xhx wen dang   xia hua xian wendang xiahuaxian w d   x h x wd xhx"
+  },
+  {
+    "id": "ddoc-superscript",
+    "source": "official",
+    "name": {
+      "zh": "文档：上标",
+      "en": "Docs: Superscript"
+    },
+    "description": {
+      "zh": "把选中文本设为上标",
+      "en": "Make the selection superscript"
+    },
+    "windows": "Ctrl + .",
+    "mac": "⌘ .",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "上标"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： shang biao wendang：shangbiao w d ： s b wd：sb wen dang   shang biao wendang shangbiao w d   s b wd sb"
+  },
+  {
+    "id": "ddoc-subscript",
+    "source": "official",
+    "name": {
+      "zh": "文档：下标",
+      "en": "Docs: Subscript"
+    },
+    "description": {
+      "zh": "把选中文本设为下标",
+      "en": "Make the selection subscript"
+    },
+    "windows": "Ctrl + ,",
+    "mac": "⌘ ,",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "下标"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： xia biao wendang：xiabiao w d ： x b wd：xb wen dang   xia biao wendang xiabiao w d   x b wd xb"
+  },
+  {
+    "id": "ddoc-font-up",
+    "source": "official",
+    "name": {
+      "zh": "文档：增大字号",
+      "en": "Docs: Increase font size"
+    },
+    "description": {
+      "zh": "放大选中文本字号",
+      "en": "Increase the font size"
+    },
+    "windows": "Ctrl + Shift + >",
+    "mac": "⌘ ⇧ >",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "字号"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： zeng da zi hao wendang：zengdazihao w d ： z d z h wd：zdzh wen dang   zi hao wendang zihao w d   z h wd zh"
+  },
+  {
+    "id": "ddoc-font-down",
+    "source": "official",
+    "name": {
+      "zh": "文档：减小字号",
+      "en": "Docs: Decrease font size"
+    },
+    "description": {
+      "zh": "缩小选中文本字号",
+      "en": "Decrease the font size"
+    },
+    "windows": "Ctrl + Shift + <",
+    "mac": "⌘ ⇧ <",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "字号"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： jian xiao zi hao wendang：jianxiaozihao w d ： j x z h wd：jxzh wen dang   zi hao wendang zihao w d   z h wd zh"
+  },
+  {
+    "id": "ddoc-copy-format",
+    "source": "official",
+    "name": {
+      "zh": "文档：复制格式",
+      "en": "Docs: Copy formatting"
+    },
+    "description": {
+      "zh": "复制选中文本的格式",
+      "en": "Copy the formatting"
+    },
+    "windows": "Ctrl + Shift + C",
+    "mac": "⌘ ⇧ C",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "格式"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： fu zhi ge shi wendang：fuzhigeshi w d ： f z g s wd：fzgs wen dang   ge shi wendang geshi w d   g s wd gs"
+  },
+  {
+    "id": "ddoc-paste-format",
+    "source": "official",
+    "name": {
+      "zh": "文档：粘贴格式",
+      "en": "Docs: Paste formatting"
+    },
+    "description": {
+      "zh": "把复制的格式应用到目标文本",
+      "en": "Apply the copied formatting"
+    },
+    "windows": "Ctrl + Shift + V",
+    "mac": "⌘ ⇧ V",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "格式"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： nian tie ge shi wendang：niantiegeshi w d ： n t g s wd：ntgs wen dang   ge shi wendang geshi w d   g s wd gs"
+  },
+  {
+    "id": "ddoc-clear-format",
+    "source": "official",
+    "name": {
+      "zh": "文档：清除格式",
+      "en": "Docs: Clear formatting"
+    },
+    "description": {
+      "zh": "清除选中文本的格式",
+      "en": "Clear the formatting"
+    },
+    "windows": "Ctrl + \\",
+    "mac": "⌘ \\",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "清除"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： qing chu ge shi wendang：qingchugeshi w d ： q c g s wd：qcgs wen dang   qing chu wendang qingchu w d   q c wd qc"
+  },
+  {
+    "id": "ddoc-mention",
+    "source": "official",
+    "name": {
+      "zh": "文档：提及某人",
+      "en": "Docs: Mention"
+    },
+    "description": {
+      "zh": "输入 @ 提及协作者",
+      "en": "Type @ to mention someone"
+    },
+    "windows": "@",
+    "mac": "@",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "提及"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： ti ji mou ren wendang：tijimouren w d ： t j m r wd：tjmr wen dang   ti ji wendang tiji w d   t j wd tj"
+  },
+  {
+    "id": "ddoc-link",
+    "source": "official",
+    "name": {
+      "zh": "文档：超链接",
+      "en": "Docs: Hyperlink"
+    },
+    "description": {
+      "zh": "为选中文字插入链接",
+      "en": "Insert a hyperlink"
+    },
+    "windows": "Ctrl + K",
+    "mac": "⌘ K",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "链接"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： chao lian jie wendang：chaolianjie w d ： c l j wd：clj wen dang   lian jie wendang lianjie w d   l j wd lj"
+  },
+  {
+    "id": "ddoc-heading",
+    "source": "official",
+    "name": {
+      "zh": "文档：标题 1–4",
+      "en": "Docs: Heading 1–4"
+    },
+    "description": {
+      "zh": "把段落设为 1–4 级标题",
+      "en": "Apply heading 1–4"
+    },
+    "windows": "Ctrl + Alt + 1…4",
+    "mac": "⌘ ⌥ 1…4",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "标题"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： biao ti   1 – 4 wendang：biaoti 1–4 w d ： b t   1 – 4 wd：bt 1–4 wen dang   biao ti wendang biaoti w d   b t wd bt"
+  },
+  {
+    "id": "ddoc-paragraph",
+    "source": "official",
+    "name": {
+      "zh": "文档：正文",
+      "en": "Docs: Paragraph"
+    },
+    "description": {
+      "zh": "把段落恢复为正文",
+      "en": "Convert to normal paragraph"
+    },
+    "windows": "Ctrl + Alt + 0",
+    "mac": "⌘ ⌥ 0",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "正文"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： zheng wen wendang：zhengwen w d ： z w wd：zw wen dang   zheng wen wendang zhengwen w d   z w wd zw"
+  },
+  {
+    "id": "ddoc-ordered-list",
+    "source": "official",
+    "name": {
+      "zh": "文档：有序列表",
+      "en": "Docs: Numbered list"
+    },
+    "description": {
+      "zh": "创建有序列表",
+      "en": "Create a numbered list"
+    },
+    "windows": "Ctrl + Shift + 7",
+    "mac": "⌘ ⇧ 7",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "列表"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： you xu lie biao wendang：youxuliebiao w d ： y x l b wd：yxlb wen dang   lie biao wendang liebiao w d   l b wd lb"
+  },
+  {
+    "id": "ddoc-bullet-list",
+    "source": "official",
+    "name": {
+      "zh": "文档：无序列表",
+      "en": "Docs: Bullet list"
+    },
+    "description": {
+      "zh": "创建无序列表",
+      "en": "Create a bullet list"
+    },
+    "windows": "Ctrl + Shift + 8",
+    "mac": "⌘ ⇧ 8",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "列表"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： wu xu lie biao wendang：wuxuliebiao w d ： w x l b wd：wxlb wen dang   lie biao wendang liebiao w d   l b wd lb"
+  },
+  {
+    "id": "ddoc-task-list",
+    "source": "official",
+    "name": {
+      "zh": "文档：任务列表",
+      "en": "Docs: Task list"
+    },
+    "description": {
+      "zh": "创建待办任务列表",
+      "en": "Create a task list"
+    },
+    "windows": "Ctrl + Shift + Y",
+    "mac": "⌘ ⇧ Y",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "待办"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： ren wu lie biao wendang：renwuliebiao w d ： r w l b wd：rwlb wen dang   dai ban wendang daiban w d   d b wd db"
+  },
+  {
+    "id": "ddoc-indent",
+    "source": "official",
+    "name": {
+      "zh": "文档：增加缩进",
+      "en": "Docs: Increase indent"
+    },
+    "description": {
+      "zh": "把当前段落缩进一级",
+      "en": "Indent the paragraph"
+    },
+    "windows": "Tab",
+    "mac": "Tab",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "缩进"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： zeng jia suo jin wendang：zengjiasuojin w d ： z j s j wd：zjsj wen dang   suo jin wendang suojin w d   s j wd sj"
+  },
+  {
+    "id": "ddoc-outdent",
+    "source": "official",
+    "name": {
+      "zh": "文档：减少缩进",
+      "en": "Docs: Decrease indent"
+    },
+    "description": {
+      "zh": "把当前段落减少一级缩进",
+      "en": "Outdent the paragraph"
+    },
+    "windows": "Shift + Tab",
+    "mac": "⇧ Tab",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "缩进"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： jian shao suo jin wendang：jianshaosuojin w d ： j s s j wd：jssj wen dang   suo jin wendang suojin w d   s j wd sj"
+  },
+  {
+    "id": "ddoc-align-left",
+    "source": "official",
+    "name": {
+      "zh": "文档：左对齐",
+      "en": "Docs: Align left"
+    },
+    "description": {
+      "zh": "段落左对齐",
+      "en": "Align left"
+    },
+    "windows": "Ctrl + Shift + L",
+    "mac": "⌘ ⇧ L",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "对齐"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： zuo dui qi wendang：zuoduiqi w d ： z d q wd：zdq wen dang   dui qi wendang duiqi w d   d q wd dq"
+  },
+  {
+    "id": "ddoc-align-center",
+    "source": "official",
+    "name": {
+      "zh": "文档：居中",
+      "en": "Docs: Align center"
+    },
+    "description": {
+      "zh": "段落居中对齐",
+      "en": "Align center"
+    },
+    "windows": "Ctrl + Shift + E",
+    "mac": "⌘ ⇧ E",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "对齐"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： ju zhong wendang：juzhong w d ： j z wd：jz wen dang   dui qi wendang duiqi w d   d q wd dq"
+  },
+  {
+    "id": "ddoc-align-right",
+    "source": "official",
+    "name": {
+      "zh": "文档：右对齐",
+      "en": "Docs: Align right"
+    },
+    "description": {
+      "zh": "段落右对齐",
+      "en": "Align right"
+    },
+    "windows": "Ctrl + Shift + R",
+    "mac": "⌘ ⇧ R",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "对齐"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： you dui qi wendang：youduiqi w d ： y d q wd：ydq wen dang   dui qi wendang duiqi w d   d q wd dq"
+  },
+  {
+    "id": "ddoc-align-justify",
+    "source": "official",
+    "name": {
+      "zh": "文档：两端对齐",
+      "en": "Docs: Justify"
+    },
+    "description": {
+      "zh": "段落两端对齐",
+      "en": "Justify the paragraph"
+    },
+    "windows": "Ctrl + Shift + J",
+    "mac": "⌘ ⇧ J",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "对齐"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： liang duan dui qi wendang：liangduanduiqi w d ： l d d q wd：lddq wen dang   dui qi wendang duiqi w d   d q wd dq"
+  },
+  {
+    "id": "ddoc-undo",
+    "source": "official",
+    "name": {
+      "zh": "文档：撤销",
+      "en": "Docs: Undo"
+    },
+    "description": {
+      "zh": "撤销上一步操作",
+      "en": "Undo the last action"
+    },
+    "windows": "Ctrl + Z",
+    "mac": "⌘ Z",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "撤销"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： che xiao wendang：chexiao w d ： c x wd：cx wen dang   che xiao wendang chexiao w d   c x wd cx"
+  },
+  {
+    "id": "ddoc-redo",
+    "source": "official",
+    "name": {
+      "zh": "文档：重做",
+      "en": "Docs: Redo"
+    },
+    "description": {
+      "zh": "重做被撤销的操作",
+      "en": "Redo the last undone action"
+    },
+    "windows": "Ctrl + Y",
+    "mac": "⌘ Y",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "重做"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： zhong zuo wendang：zhongzuo w d ： z z wd：zz wen dang   zhong zuo wendang zhongzuo w d   z z wd zz"
+  },
+  {
+    "id": "ddoc-find",
+    "source": "official",
+    "name": {
+      "zh": "文档：查找",
+      "en": "Docs: Find"
+    },
+    "description": {
+      "zh": "在当前文档中查找",
+      "en": "Find in the document"
+    },
+    "windows": "Ctrl + F",
+    "mac": "⌘ F",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "查找"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： cha zhao wendang：chazhao w d ： c z wd：cz wen dang   cha zhao wendang chazhao w d   c z wd cz"
+  },
+  {
+    "id": "ddoc-replace",
+    "source": "official",
+    "name": {
+      "zh": "文档：查找与替换",
+      "en": "Docs: Find and replace"
+    },
+    "description": {
+      "zh": "查找并替换文字",
+      "en": "Find and replace text"
+    },
+    "windows": "Ctrl + H",
+    "mac": "⌘ H",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "替换"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： cha zhao yu ti huan wendang：chazhaoyutihuan w d ： c z y t h wd：czyth wen dang   ti huan wendang tihuan w d   t h wd th"
+  },
+  {
+    "id": "ddoc-present",
+    "source": "official",
+    "name": {
+      "zh": "文档：演示模式 / 全屏",
+      "en": "Docs: Present mode"
+    },
+    "description": {
+      "zh": "进入演示模式并全屏",
+      "en": "Enter presentation mode"
+    },
+    "windows": "Ctrl + Shift + P",
+    "mac": "⌘ ⇧ P",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "演示"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： yan shi mo shi   /   quan ping wendang：yanshimoshi / quanping w d ： y s m s   /   q p wd：ysms / qp wen dang   yan shi wendang yanshi w d   y s wd ys"
+  },
+  {
+    "id": "ddoc-zoom-in",
+    "source": "official",
+    "name": {
+      "zh": "文档：演示放大",
+      "en": "Docs: Zoom in"
+    },
+    "description": {
+      "zh": "演示模式下放大页面",
+      "en": "Zoom in during presentation"
+    },
+    "windows": "Ctrl + +",
+    "mac": "⌘ +",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "放大"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： yan shi fang da wendang：yanshifangda w d ： y s f d wd：ysfd wen dang   fang da wendang fangda w d   f d wd fd"
+  },
+  {
+    "id": "ddoc-zoom-out",
+    "source": "official",
+    "name": {
+      "zh": "文档：演示缩小",
+      "en": "Docs: Zoom out"
+    },
+    "description": {
+      "zh": "演示模式下缩小页面",
+      "en": "Zoom out during presentation"
+    },
+    "windows": "Ctrl + -",
+    "mac": "⌘ -",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "缩小"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： yan shi suo xiao wendang：yanshisuoxiao w d ： y s s x wd：yssx wen dang   suo xiao wendang suoxiao w d   s x wd sx"
+  },
+  {
+    "id": "ddoc-print",
+    "source": "official",
+    "name": {
+      "zh": "文档：打印",
+      "en": "Docs: Print"
+    },
+    "description": {
+      "zh": "打印当前文档",
+      "en": "Print the document"
+    },
+    "windows": "Ctrl + P",
+    "mac": "⌘ P",
+    "linux": "—",
+    "keywords": [
+      "文档",
+      "打印"
+    ],
+    "appId": "dingtalk",
+    "type": "software",
+    "category": "productivity",
+    "pinyin": "wen dang ： da yin wendang：dayin w d ： d y wd：dy wen dang   da yin wendang dayin w d   d y wd dy"
   }
 ]

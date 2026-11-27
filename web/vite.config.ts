@@ -12,5 +12,9 @@ export default defineConfig({
   build: {
     outDir: 'dist',
     sourcemap: false,
+    // Do not wipe dist on every build: it holds ~500 generated pages, and a
+    // bulk delete trips the host's safe-delete confirmation prompt. Stale
+    // hashed assets are harmless; prune manually when needed.
+    emptyOutDir: false,
   },
 })

@@ -107,7 +107,7 @@
 ### AdSense 集成（2026-11-27）
 - 发布商 ID：`ca-pub-5917531740759375`。
 - 代码段放在 `web/index.html` 的 `<head>` 中，构建时由 `gen-static-pages.ts` 复制进全部静态页（改完必须 `npm run build`，不要只改 `dist`）。
-- `web/public/ads.txt` 存放授权行；构建后自动出现在 `dist/ads.txt`。
+- `web/public/ads.txt` 存放授权行；构建后自动出现在 `dist/ads.txt`。线上实测 200 + `text/plain`，内容正确；AdSense 显示「未找到」通常只是尚未重爬（无手动触发）。
 - 网页端隐私政策：`web/public/privacy-policy.html`，线上 `https://keyatlas.pages.dev/privacy-policy`（Pages 会 308 掉 `.html`，链接一律写无后缀）；全站页脚有入口（i18n `footerPrivacy`）。
 - `gen-sitemap.ts` 在 vite build 之后才执行，必须同时写 `public/` 与 `dist/`，否则 dist 的 sitemap 落后一次构建。
 

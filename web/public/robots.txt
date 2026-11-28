@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://keyatlas.app/sitemap.xml
+Sitemap: https://keyatlas.pages.dev/sitemap.xml
